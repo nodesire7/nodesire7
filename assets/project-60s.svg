@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-labelledby="t d">
+<title id="t">60s</title><desc id="d">Original pastel illustration of a news brief and automated data stream.</desc>
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#e4f6f0"/><stop offset="1" stop-color="#d7eee8"/></linearGradient><filter id="s"><feDropShadow dy="7" stdDeviation="8" flood-color="#6d9f94" flood-opacity=".16"/></filter></defs>
+<rect width="420" height="250" rx="24" fill="url(#a)"/><circle cx="60" cy="45" r="43" fill="#fff" opacity=".45"/>
+<g filter="url(#s)"><rect x="120" y="38" width="180" height="158" rx="17" fill="#fff"/><rect x="141" y="61" width="138" height="16" rx="8" fill="#9acfc1"/><rect x="141" y="91" width="138" height="8" rx="4" fill="#d8eae5"/><rect x="141" y="108" width="112" height="8" rx="4" fill="#d8eae5"/><rect x="141" y="132" width="58" height="43" rx="9" fill="#b9e2d7"/><path d="M211 164l18-20 16 11 19-25" fill="none" stroke="#78b9a8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="210" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#548d80">DATA AUTOMATION</text></svg>
