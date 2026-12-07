@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+<title id="title">技术栈</title><desc id="desc">统一浅色番组风格的开发技术标签。</desc>
+<rect width="1200" height="170" rx="6" fill="#ffffff"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="17" fill="#555555" text-anchor="middle">
+ <g fill="#fafafa" stroke="#e8e8e8">
+  <rect x="12" y="12" width="126" height="42" rx="4"/><rect x="150" y="12" width="126" height="42" rx="4"/><rect x="288" y="12" width="126" height="42" rx="4"/><rect x="426" y="12" width="126" height="42" rx="4"/><rect x="564" y="12" width="126" height="42" rx="4"/><rect x="702" y="12" width="126" height="42" rx="4"/><rect x="840" y="12" width="126" height="42" rx="4"/><rect x="978" y="12" width="126" height="42" rx="4"/>
+  <rect x="81" y="68" width="126" height="42" rx="4"/><rect x="219" y="68" width="126" height="42" rx="4"/><rect x="357" y="68" width="126" height="42" rx="4"/><rect x="495" y="68" width="126" height="42" rx="4"/><rect x="633" y="68" width="126" height="42" rx="4"/><rect x="771" y="68" width="126" height="42" rx="4"/><rect x="909" y="68" width="126" height="42" rx="4"/>
+ </g>
+ <g fill="#f09199">
+  <circle cx="34" cy="33" r="4"/><circle cx="172" cy="33" r="4"/><circle cx="310" cy="33" r="4"/><circle cx="448" cy="33" r="4"/><circle cx="586" cy="33" r="4"/><circle cx="724" cy="33" r="4"/><circle cx="862" cy="33" r="4"/><circle cx="1000" cy="33" r="4"/>
+  <circle cx="103" cy="89" r="4"/><circle cx="241" cy="89" r="4"/><circle cx="379" cy="89" r="4"/><circle cx="517" cy="89" r="4"/><circle cx="655" cy="89" r="4"/><circle cx="793" cy="89" r="4"/><circle cx="931" cy="89" r="4"/>
+ </g>
+ <g>
+  <text x="82" y="39">Python</text><text x="220" y="39">JavaScript</text><text x="358" y="39">TypeScript</text><text x="496" y="39">Node.js</text><text x="634" y="39">React</text><text x="772" y="39">Next.js</text><text x="910" y="39">HTML / CSS</text><text x="1048" y="39">PostgreSQL</text>
+  <text x="151" y="95">Docker</text><text x="289" y="95">Linux</text><text x="427" y="95">Ubuntu</text><text x="565" y="95">Git</text><text x="703" y="95">GitHub Actions</text><text x="841" y="95">MySQL</text><text x="979" y="95">Redis / Nginx</text>
+ </g>
+</g>
+<rect x="12" y="132" width="1176" height="2" fill="#f3d9dc"/>
+<rect x="12" y="132" width="96" height="2" fill="#f09199"/>
+</svg>
