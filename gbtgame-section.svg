@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-labelledby="t d">
+<title id="t">GBTGAME 项目生态</title><desc id="d">Official GBTGAME brand area integrated into the same Bangumi-inspired white card system.</desc>
+<rect x="1" y="1" width="1198" height="126" rx="5" fill="#fff" stroke="#e5e5e5"/><rect x="1" y="1" width="6" height="126" fill="#f09199"/>
+<image href="https://raw.githubusercontent.com/nodesire7/nodesire7/main/GBTGAME-final.svg" x="32" y="44" width="176" height="36"/>
+<path d="M240 20V108" stroke="#e8e8e8"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif">
+<text x="270" y="48" font-size="20" font-weight="600" fill="#333">GBTGAME 项目生态</text>
+<text x="270" y="76" font-size="14" fill="#777">游戏资源 · 社区服务 · 自动化发布 · 内容平台</text>
+<text x="270" y="101" font-size="12" fill="#d7838c">主站　·　社区　·　资源平台　·　在线影院</text>
+</g></svg>
