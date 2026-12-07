@@ -102,7 +102,7 @@
 
 <div align="center">
 <a href="https://github.com/rowkavdev/GitHub-profile-stats">
-<img src="https://ghstats.dev/api/card?username=nodesire7&theme=sakura&size=compact&compact_count=4&bg=fffafd&text=514652&title_color=d86f92&icon_color=e88eaa&border_color=f3dce5&border_radius=16&hide=issues,followers" width="100%" alt="GitHub profile statistics for nodesire7" />
+<img src="https://ghstats.dev/api/card?username=nodesire7&amp;theme=sakura&amp;size=compact&amp;compact_count=4&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;icon_color=e88eaa&amp;border_color=f3dce5&amp;border_radius=16&amp;hide=issues,followers" width="100%" alt="GitHub profile statistics for nodesire7" />
 </a>
 </div>
 
@@ -110,7 +110,7 @@
 
 <div align="center">
 <a href="https://github.com/rowkavdev/GitHub-profile-stats">
-<img src="https://ghstats.dev/api/langs?username=nodesire7&theme=sakura&layout=bar&max_langs=6&bg=fffafd&text=514652&title_color=d86f92&border_color=f3dce5&border_radius=16" width="100%" alt="GitHub language distribution for nodesire7" />
+<img src="https://ghstats.dev/api/langs?username=nodesire7&amp;theme=sakura&amp;layout=bar&amp;max_langs=6&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;border_color=f3dce5&amp;border_radius=16" width="100%" alt="GitHub language distribution for nodesire7" />
 </a>
 </div>
 
@@ -118,7 +118,7 @@
 
 <div align="center">
 <a href="https://github.com/rowkavdev/GitHub-profile-stats">
-<img src="https://ghstats.dev/api/sparkline?username=nodesire7&days=30&width=800&height=120&line_color=e887a6&fill_color=fff0f5&bg=fffafd&hide_border=true&border_radius=12" width="100%" alt="GitHub activity trend over the last 30 days" />
+<img src="https://ghstats.dev/api/sparkline?username=nodesire7&amp;days=30&amp;width=800&amp;height=120&amp;line_color=e887a6&amp;fill_color=fff0f5&amp;bg=fffafd&amp;hide_border=true&amp;border_radius=12" width="100%" alt="GitHub activity trend over the last 30 days" />
 </a>
 </div>
 
