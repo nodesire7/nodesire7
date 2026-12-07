@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-labelledby="t d">
+<title id="t">GBT 在线影院</title><desc id="d">Original pastel illustration of a media screen and film frame.</desc>
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#ffe8ef"/><stop offset="1" stop-color="#f8d9e8"/></linearGradient><filter id="s"><feDropShadow dy="7" stdDeviation="8" flood-color="#bf8297" flood-opacity=".16"/></filter></defs>
+<rect width="420" height="250" rx="24" fill="url(#a)"/>
+<circle cx="350" cy="45" r="55" fill="#fff" opacity=".45"/><circle cx="55" cy="205" r="35" fill="#fff" opacity=".35"/>
+<g filter="url(#s)"><rect x="80" y="38" width="260" height="160" rx="18" fill="#fff"/><rect x="94" y="52" width="232" height="132" rx="11" fill="#f8a8bd"/>
+<path d="M94 145l63-58 44 39 37-29 88 87H94z" fill="#f6d6e1"/><circle cx="269" cy="87" r="17" fill="#ffe08a"/>
+<path d="M185 100l0 39 34-19.5z" fill="#fff" opacity=".95"/></g>
+<rect x="138" y="204" width="144" height="9" rx="4.5" fill="#e99ab2"/><text x="210" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#a45e78">MEDIA PLATFORM</text>
+</svg>
