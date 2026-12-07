@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="t d">
+<title id="t">GitHub activity section</title><desc id="d">Soft sakura section heading for contribution and activity data.</desc>
+<rect width="1200" height="112" rx="20" fill="#fff5f8"/>
+<rect x="0" y="0" width="8" height="112" rx="4" fill="#ed8eaa"/>
+<g transform="translate(38 27)" fill="none" stroke="#df7d9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="4" width="48" height="46" rx="9"/><path d="M0 17h48M13 0v9M35 0v9"/><path d="M12 28h6m8 0h6m-20 11h6m8 0h6"/>
+</g>
+<text x="112" y="48" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#4b3c48">开发活动</text>
+<text x="112" y="76" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#bd7890">GITHUB ACTIVITY · CONTRIBUTIONS · MOMENTUM</text>
+<g fill="#f0a1b7" opacity=".8"><circle cx="1080" cy="35" r="6"/><circle cx="1102" cy="35" r="6"/><circle cx="1124" cy="35" r="6"/><circle cx="1146" cy="35" r="6"/><circle cx="1080" cy="57" r="6"/><circle cx="1102" cy="57" r="6"/><circle cx="1124" cy="57" r="6"/><circle cx="1146" cy="57" r="6"/><circle cx="1080" cy="79" r="6"/><circle cx="1102" cy="79" r="6"/><circle cx="1124" cy="79" r="6"/><circle cx="1146" cy="79" r="6"/></g>
+</svg>
