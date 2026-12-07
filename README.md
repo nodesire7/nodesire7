@@ -1,23 +1,20 @@
 <!-- NODESIRE7 PROFILE · 中文优先 / English below -->
 
 <p align="center">
-  <img src="./profile-banner.svg" width="100%" alt="NODESIRE7 个人主页头部" />
+  <img src="./profile-banner.svg" alt="NODESIRE7 个人主页头部" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/nodesire7">GitHub 主页</a>
-  <span>　·　</span>
+  <a href="https://github.com/nodesire7">GitHub 主页</a> ·
   <a href="https://gbtgame.me">GBTGAME 官方网站</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=访问量" width="120" alt="主页访问量统计" />
+  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=访问量" alt="主页访问量" />
 </p>
 
 <p align="center">
-  <a href="#中文">简体中文</a>
-  <span>　/　</span>
-  <a href="#english">English</a>
+  <a href="#中文">简体中文</a> · <a href="#english">English</a>
 </p>
 
 ---
