@@ -35,24 +35,30 @@
 ## 项目展示
 
 <div align="center">
-  <img src="./project-showcase.svg" width="100%" alt="GBT 在线影院、PanIndex、60s 和游戏工具项目卡片" />
+  <a href="https://tv.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clapperboard.svg" width="40" height="40" alt="影视平台图标" /></a>
+  <a href="https://pan.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-kanban.svg" width="40" height="40" alt="资源管理图标" /></a>
+  <a href="https://github.com/nodesire7/60s"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/newspaper.svg" width="40" height="40" alt="资讯项目图标" /></a>
+  <a href="https://github.com/nodesire7?tab=repositories"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg" width="40" height="40" alt="游戏工具图标" /></a>
 </div>
 
 <div align="center">
   <a href="https://tv.gbtgame.me">GBT 在线影院</a>　·　
-  <a href="https://github.com/nodesire7/GBT-Cinema">项目仓库</a>
-  <br/>
   <a href="https://pan.gbtgame.me">PanIndex</a>　·　
-  <a href="https://github.com/nodesire7/panindex">项目仓库</a>
-  <br/>
-  <a href="https://github.com/nodesire7/60s">60s 项目仓库</a>　·　
-  <a href="https://github.com/nodesire7?tab=repositories">全部公开项目</a>
+  <a href="https://github.com/nodesire7/60s">60s</a>　·　
+  <a href="https://github.com/nodesire7?tab=repositories">游戏工具与全部项目</a>
 </div>
+
+- **GBT 在线影院：** 影视聚合、自托管播放、账号体系与弹幕服务。
+- **PanIndex：** 网盘资源管理、Steam 信息整合与自动发布工作流。
+- **60s：** 每日资讯采集、缓存判断与 Pages 自动构建。
+- **游戏工具：** Windows 游戏辅助工具、修改器与自动化项目。
 
 ## 技术栈
 
 <div align="center">
-  <img src="./tech-stack.svg" width="100%" alt="开发技术与工具" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&theme=light&perline=9" alt="Python、JavaScript、TypeScript、Node.js、HTML、CSS、React、Next.js、Docker、Linux、Ubuntu、Git、GitHub、GitHub Actions、PostgreSQL、MySQL、Redis、Nginx" />
+  </a>
 </div>
 
 ## 开发数据
