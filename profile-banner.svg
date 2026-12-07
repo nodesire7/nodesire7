@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">NODESIRE7 Developer Profile</title>
+  <desc id="desc">Dark technology banner with cyan and blue circuit lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset=".55" stop-color="#10283b"/>
+      <stop offset="1" stop-color="#123d61"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#8bdcf4" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".62">
+    <path d="M770 0V55H850V100H940V145H1200"/>
+    <path d="M890 0V35H980V75H1080V120H1200"/>
+    <path d="M740 300V250H820V215H930V180H1200"/>
+    <path d="M1010 300V260H1090V220H1200"/>
+    <path d="M0 235H80V195H155V160H245"/>
+    <path d="M0 265H45V235H120"/>
+  </g>
+  <g fill="#67e8f9" opacity=".85" filter="url(#glow)">
+    <circle cx="850" cy="55" r="4"/><circle cx="940" cy="145" r="4"/><circle cx="980" cy="35" r="4"/><circle cx="930" cy="180" r="4"/><circle cx="155" cy="160" r="4"/>
+  </g>
+  <path d="M72 74H1128" stroke="#67e8f9" stroke-opacity=".22"/>
+  <path d="M72 225H1128" stroke="#67e8f9" stroke-opacity=".22"/>
+  <text x="82" y="151" fill="#f8fafc" font-family="Arial,Helvetica,sans-serif" font-size="66" font-weight="800" letter-spacing="5">NODESIRE7</text>
+  <rect x="84" y="177" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="84" y="207" fill="#c4dce9" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="3">DEVELOPMENT · AUTOMATION · GAME TOOLS</text>
+  <text x="1115" y="270" text-anchor="end" fill="#7dd3fc" opacity=".7" font-family="monospace" font-size="12" letter-spacing="2">BUILD / IMPROVE / REPEAT</text>
+</svg>
