@@ -1,21 +1,20 @@
-<!-- NODESIRE7 PROFILE · 中文优先 / English below -->
+<!-- NODESIRE7 GitHub Profile · 中文优先 / English below -->
 
-<p align="center">
-  <img src="./profile-banner.svg" alt="NODESIRE7 个人主页头部" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/nodesire7">GitHub 主页</a> ·
-  <a href="https://gbtgame.me">GBTGAME 官方网站</a>
-</p>
+# NODESIRE7
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=访问量" alt="主页访问量" />
-</p>
+**独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者**
 
-<p align="center">
-  <a href="#中文">简体中文</a> · <a href="#english">English</a>
-</p>
+Independent Developer · Automation Engineer · Game & Web Tools
+
+<a href="https://github.com/nodesire7">GitHub 主页</a> · <a href="https://gbtgame.me">GBTGAME 官方网站</a>
+
+<img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=主页访问量" alt="主页访问量" />
+
+<a href="#中文">简体中文</a> · <a href="#english">English</a>
+
+</div>
 
 ---
 
@@ -25,35 +24,53 @@
 
 专注于把想法转化为可长期使用的工具与服务。主要涉及自动化开发、游戏工具、Web 平台、数据处理和自托管服务，重视实际体验、运行稳定性与持续维护。
 
-<div align="center">
-  <img src="./about-profile.svg" width="100%" alt="开发方向、兴趣领域、工程实践和项目理念" />
-</div>
+- **开发方向：** Python、JavaScript / TypeScript、Web 应用、自动化与系统集成
+- **兴趣领域：** PC 游戏工具、游戏移植与资源管理、影视与内容平台
+- **工程实践：** Docker、Linux、GitHub Actions、CI/CD、API 与服务部署
+- **做事方式：** 自动化重复流程、提升系统可靠性、持续迭代并解决真实问题
 
 ## 项目展示
 
-<div align="center">
-  <a href="https://tv.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clapperboard.svg" width="40" height="40" alt="影视平台图标" /></a>
-  <a href="https://pan.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-kanban.svg" width="40" height="40" alt="资源管理图标" /></a>
-  <a href="https://github.com/nodesire7/60s"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/newspaper.svg" width="40" height="40" alt="资讯项目图标" /></a>
-  <a href="https://github.com/nodesire7?tab=repositories"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg" width="40" height="40" alt="游戏工具图标" /></a>
-</div>
+<p>
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clapperboard.svg" width="20" height="20" alt="影视项目" />
+  **GBT 在线影院**
+  <br/>
+  影视聚合与自托管播放平台，持续完善播放体验、账号体系和弹幕服务。
+  <br/>
+  <a href="https://tv.gbtgame.me">访问影院</a> · <a href="https://github.com/nodesire7/GBT-Cinema">项目仓库</a>
+</p>
 
-<div align="center">
-  <a href="https://tv.gbtgame.me">GBT 在线影院</a>　·　
-  <a href="https://pan.gbtgame.me">PanIndex</a>　·　
-  <a href="https://github.com/nodesire7/60s">60s</a>　·　
-  <a href="https://github.com/nodesire7?tab=repositories">游戏工具与全部项目</a>
-</div>
+<p>
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-kanban.svg" width="20" height="20" alt="资源管理项目" />
+  **PanIndex**
+  <br/>
+  网盘资源管理与发布工作流，整合资源入库、分享、Steam 信息和自动化发布。
+  <br/>
+  <a href="https://pan.gbtgame.me">访问平台</a> · <a href="https://github.com/nodesire7/panindex">项目仓库</a>
+</p>
 
-- **GBT 在线影院：** 影视聚合、自托管播放、账号体系与弹幕服务。
-- **PanIndex：** 网盘资源管理、Steam 信息整合与自动发布工作流。
-- **60s：** 每日资讯采集、缓存判断与 Pages 自动构建。
-- **游戏工具：** Windows 游戏辅助工具、修改器与自动化项目。
+<p>
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/newspaper.svg" width="20" height="20" alt="资讯项目" />
+  **60s**
+  <br/>
+  每日资讯数据采集与 Pages 展示，关注缓存策略、更新判断和自动化构建。
+  <br/>
+  <a href="https://github.com/nodesire7/60s">项目仓库</a>
+</p>
+
+<p>
+  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg" width="20" height="20" alt="游戏工具" />
+  **游戏工具与修改器**
+  <br/>
+  面向 PC 游戏开发辅助工具、修改器和 Windows 自动化程序。
+  <br/>
+  <a href="https://github.com/nodesire7?tab=repositories">浏览全部项目</a>
+</p>
 
 ## 技术栈
 
 <div align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://github.com/tandpfun/skill-icons">
     <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&theme=light&perline=9" alt="Python、JavaScript、TypeScript、Node.js、HTML、CSS、React、Next.js、Docker、Linux、Ubuntu、Git、GitHub、GitHub Actions、PostgreSQL、MySQL、Redis、Nginx" />
   </a>
 </div>
@@ -61,7 +78,7 @@
 ## 开发数据
 
 <div align="center">
-  <table border="0" width="100%" cellpadding="6" cellspacing="0">
+  <table width="100%" border="0" cellpadding="4" cellspacing="0">
     <tr>
       <td width="50%" align="center" valign="top">
         <img src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=333333&icon_color=f09199&text_color=666666&rank_icon=github&locale=cn" width="100%" height="195" alt="GitHub 统计数据" />
@@ -79,21 +96,18 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=贡献活动记录&bg_color=ffffff&color=666666&line=f09199&point=e47f8b&area=true&hide_border=true" width="100%" alt="GitHub 贡献活动记录" />
-  <br/><br/>
+  <br/>
   <img src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub 贡献轨迹动画" />
 </div>
 
-## GBTGAME 项目生态
+## GBTGAME
 
 <div align="center">
   <a href="https://gbtgame.me"><img src="./gbtgame-brand.svg" width="176" height="36" alt="GBTGAME 官方标志" /></a>
   <br/>
-  <sub>围绕游戏资源、社区服务、自动化发布与内容平台持续构建</sub>
-  <br/><br/>
-  <a href="https://gbtgame.me">主站</a>　·　
-  <a href="https://bbs.gbtgame.me">社区</a>　·　
-  <a href="https://pan.gbtgame.me">资源平台</a>　·　
-  <a href="https://tv.gbtgame.me">在线影院</a>
+  游戏资源 · 社区服务 · 自动化发布 · 内容平台
+  <br/>
+  <a href="https://gbtgame.me">主站</a> · <a href="https://bbs.gbtgame.me">社区</a> · <a href="https://pan.gbtgame.me">资源平台</a> · <a href="https://tv.gbtgame.me">在线影院</a>
 </div>
 
 ---
@@ -123,7 +137,7 @@ Independent developer focused on building practical tools and services. My work 
 Python · JavaScript · TypeScript · Node.js · React · Next.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
 
 <div align="center">
-  <strong>Thanks for visiting.</strong>
+  **Thanks for visiting.**
   <br/>
-  <sub>Build · Improve · Repeat</sub>
+  Build · Improve · Repeat
 </div>
