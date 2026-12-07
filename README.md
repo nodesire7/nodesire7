@@ -2,15 +2,9 @@
 
 <img src="./profile-header.svg" width="100%" alt="NODESIRE7 个人主页头部" />
 
-<p align="center">
-  <a href="https://github.com/nodesire7"><img src="./links/link-github.svg" alt="GitHub 主页" /></a>
-  <a href="https://gbtgame.me"><img src="./links/link-gbtgame.svg" alt="GBTGAME 官方网站" /></a>
-  <a href="#english"><img src="./links/link-english.svg" alt="English" /></a>
-</p>
+<p align="center"><a href="https://github.com/nodesire7"><img src="./links/link-github.svg" alt="GitHub 主页" /></a> <a href="https://gbtgame.me"><img src="./links/link-gbtgame.svg" alt="GBTGAME 官方网站" /></a> <a href="#english"><img src="./links/link-english.svg" alt="English" /></a></p>
 
-<p align="center">
-  <a href="https://github.com/nodesire7"><img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=主页访问量" alt="点击访问 GitHub 主页查看访问量" /></a>
-</p>
+
 
 </div>
 
@@ -30,18 +24,9 @@
   <img src="./project-showcase.svg" width="100%" alt="GBT 在线影院、PanIndex、60s 和游戏工具项目卡片" />
 </div>
 
-<p align="center">
-  <a href="https://tv.gbtgame.me"><img src="./links/link-cinema-site.svg" alt="访问 GBT 在线影院" /></a>
-  <a href="https://github.com/nodesire7/GBT-Cinema"><img src="./links/link-cinema-repo.svg" alt="GBT 在线影院项目仓库" /></a>
-</p>
-<p align="center">
-  <a href="https://pan.gbtgame.me"><img src="./links/link-panindex-site.svg" alt="访问 PanIndex" /></a>
-  <a href="https://github.com/nodesire7/panindex"><img src="./links/link-panindex-repo.svg" alt="PanIndex 项目仓库" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/nodesire7/60s"><img src="./links/link-60s-repo.svg" alt="60s 项目仓库" /></a>
-  <a href="https://github.com/nodesire7?tab=repositories"><img src="./links/link-all-projects.svg" alt="全部公开项目" /></a>
-</p>
+<p align="center"><a href="https://tv.gbtgame.me"><img src="./links/link-cinema-site.svg" alt="访问 GBT 在线影院" /></a> <a href="https://github.com/nodesire7/GBT-Cinema"><img src="./links/link-cinema-repo.svg" alt="GBT 在线影院项目仓库" /></a></p>
+<p align="center"><a href="https://pan.gbtgame.me"><img src="./links/link-panindex-site.svg" alt="访问 PanIndex" /></a> <a href="https://github.com/nodesire7/panindex"><img src="./links/link-panindex-repo.svg" alt="PanIndex 项目仓库" /></a></p>
+<p align="center"><a href="https://github.com/nodesire7/60s"><img src="./links/link-60s-repo.svg" alt="60s 项目仓库" /></a> <a href="https://github.com/nodesire7?tab=repositories"><img src="./links/link-all-projects.svg" alt="全部公开项目" /></a></p>
 
 ## 技术栈
 
@@ -92,12 +77,7 @@
   <a href="https://gbtgame.me"><img src="./GBTGAME-final.svg" width="176" height="36" alt="点击访问 GBTGAME 官方网站" /></a>
 </div>
 
-<p align="center">
-  <a href="https://gbtgame.me"><img src="./links/link-main-site.svg" alt="访问 GBTGAME 主站" /></a>
-  <a href="https://bbs.gbtgame.me"><img src="./links/link-community.svg" alt="访问 GBTGAME 社区" /></a>
-  <a href="https://pan.gbtgame.me"><img src="./links/link-resource-platform.svg" alt="访问资源平台" /></a>
-  <a href="https://tv.gbtgame.me"><img src="./links/link-online-cinema.svg" alt="访问在线影院" /></a>
-</p>
+<p align="center"><a href="https://gbtgame.me"><img src="./links/link-main-site.svg" alt="访问 GBTGAME 主站" /></a> <a href="https://bbs.gbtgame.me"><img src="./links/link-community.svg" alt="访问 GBTGAME 社区" /></a> <a href="https://pan.gbtgame.me"><img src="./links/link-resource-platform.svg" alt="访问资源平台" /></a> <a href="https://tv.gbtgame.me"><img src="./links/link-online-cinema.svg" alt="访问在线影院" /></a></p>
 
 ---
 
