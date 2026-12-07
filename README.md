@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="./profile-banner.svg" width="100%" alt="NODESIRE7 个人主页" />
-  <br/><br/>
+  <br/>
   <strong>独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者</strong>
   <br/>
   <sub>Independent Developer · Automation Engineer · Builder of Gaming and Web Tools</sub>
@@ -37,7 +37,7 @@
 ## 项目展示
 
 <div align="center">
-  <img src="./project-showcase.svg" width="100%" alt="精选项目卡片" />
+  <img src="./project-showcase.svg" width="100%" alt="四个统一尺寸的精选项目卡片" />
 </div>
 
 <div align="center">
@@ -57,31 +57,31 @@
 ## 技术栈
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&perline=9" alt="常用开发技术与工具" />
+  <img src="./tech-stack.svg" width="100%" alt="统一样式的开发技术栈" />
 </div>
 
 ## 开发数据
 
 <div align="center">
-  <img width="49%" height="195" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f7f7f7&title_color=333333&icon_color=f09199&text_color=666666&rank_icon=github&locale=cn" alt="GitHub 统计数据" />
-  <img width="49%" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=f7f7f7&title_color=333333&text_color=666666&locale=cn" alt="常用编程语言" />
+  <img width="460" height="195" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=333333&icon_color=f09199&text_color=666666&rank_icon=github&locale=cn" alt="GitHub 统计数据" />
+  <img width="460" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&title_color=333333&text_color=666666&locale=cn" alt="常用编程语言" />
   <br/>
-  <img width="82%" height="170" src="https://streak-stats.demolab.com?user=nodesire7&theme=default&hide_border=true&background=F7F7F7&ring=F09199&fire=F09199&currStreakLabel=F09199&sideLabels=666666&dates=999999&sideNums=333333&currStreakNum=333333&locale=zh_Hans" alt="GitHub 连续贡献统计" />
+  <img width="760" height="160" src="https://streak-stats.demolab.com?user=nodesire7&theme=default&hide_border=true&background=FFFFFF&ring=F09199&fire=F09199&currStreakLabel=F09199&sideLabels=666666&dates=999999&sideNums=333333&currStreakNum=333333&locale=zh_Hans" alt="GitHub 连续贡献统计" />
 </div>
 
 ## 贡献记录
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=贡献活动记录&bg_color=f7f7f7&color=666666&line=f09199&point=e47f8b&area=true&hide_border=true" alt="GitHub 贡献活动记录" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=贡献活动记录&bg_color=ffffff&color=666666&line=f09199&point=e47f8b&area=true&hide_border=true" alt="GitHub 贡献活动记录" />
   <br/>
   <img width="100%" src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" alt="GitHub 贡献轨迹动画" />
 </div>
 
-## GBTGAME
+## GBTGAME 项目生态
 
 <div align="center">
   <a href="https://gbtgame.me">
-    <img src="./GBTGAME-final.svg" width="176" height="36" alt="GBTGAME 官方标志" />
+    <img src="./gbtgame-brand.svg" width="176" height="36" alt="GBTGAME 官方动态标志" />
   </a>
   <br/>
   <sub>游戏资源 · 社区服务 · 自动化发布 · 内容平台</sub>
