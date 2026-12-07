@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
 <title id="title">NODESIRE7 — Sakura profile banner</title>
-<desc id="desc">A pastel developer profile banner using a detailed CC0 botanical cherry blossom branch illustration with naturally drifting petals.</desc>
+<desc id="desc">A pastel developer profile banner. Botanical sakura artwork will be added only as a verified local asset.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5f6"/><stop offset=".55" stop-color="#fffafd"/><stop offset="1" stop-color="#f3f0ff"/></linearGradient>
  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fa"/><stop offset=".48" stop-color="#f5b2c5"/><stop offset="1" stop-color="#df789b"/></linearGradient>
@@ -19,19 +19,7 @@
 <circle cx="1055" cy="65" r="112" fill="#ffe2eb" opacity=".58" filter="url(#soft)"/>
 <circle cx="1120" cy="238" r="128" fill="#e9e3ff" opacity=".56" filter="url(#soft)"/>
 
-<!-- Real botanical sakura branch artwork (CC0 source; see README attribution). -->
-<image href="https://freesvg.org/img/1553444947.png" x="805" y="-72" width="470" height="470" preserveAspectRatio="xMidYMid meet" opacity=".98"/>
-<!-- Soft depth wash keeps the botanical artwork integrated with the banner palette. -->
-<ellipse cx="1045" cy="170" rx="210" ry="145" fill="#fff4f7" opacity=".10"/>
-<!-- Animated loose petals drift around the photographic-style botanical branch; the name remains clear. -->
-<g opacity=".9">
- <g transform="translate(900 -36)"><use href="#fallingPetal" transform="rotate(-22) scale(.72)"/><animateTransform attributeName="transform" type="translate" values="900 -36;912 75;886 194;920 338" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="13s" begin="-3s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="-22;65;185;330" keyTimes="0;.34;.7;1" dur="8s" begin="-3s" repeatCount="indefinite"/></g>
- <g transform="translate(975 -42)"><use href="#fallingPetal" transform="rotate(34) scale(.9)"/><animateTransform attributeName="transform" type="translate" values="975 -42;954 74;990 205;960 340" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="16s" begin="-11s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="34;130;250;394" keyTimes="0;.34;.7;1" dur="10s" begin="-11s" repeatCount="indefinite"/></g>
- <g transform="translate(1045 -38)"><use href="#fallingPetal" transform="rotate(-48) scale(.62)"/><animateTransform attributeName="transform" type="translate" values="1045 -38;1062 90;1038 220;1070 340" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="14s" begin="-6s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="-48;35;155;312" keyTimes="0;.34;.7;1" dur="9s" begin="-6s" repeatCount="indefinite"/></g>
- <g transform="translate(1112 -44)"><use href="#fallingPetal" transform="rotate(18) scale(.82)"/><animateTransform attributeName="transform" type="translate" values="1112 -44;1090 85;1130 215;1100 342" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="17s" begin="-14s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="18;112;232;378" keyTimes="0;.34;.7;1" dur="11s" begin="-14s" repeatCount="indefinite"/></g>
- <g transform="translate(1170 -36)"><use href="#fallingPetal" transform="rotate(-12) scale(.7)"/><animateTransform attributeName="transform" type="translate" values="1170 -36;1180 85;1150 215;1188 342" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="15s" begin="-8s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="-12;78;205;350" keyTimes="0;.34;.7;1" dur="9s" begin="-8s" repeatCount="indefinite"/></g>
- <g transform="translate(850 -40)"><use href="#fallingPetal" transform="rotate(42) scale(.56)"/><animateTransform attributeName="transform" type="translate" values="850 -40;870 83;845 210;880 340" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="18s" begin="-16s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="42;140;255;402" keyTimes="0;.34;.7;1" dur="12s" begin="-16s" repeatCount="indefinite"/></g>
-</g>
+<!-- Botanical artwork intentionally omitted until a local, verified image asset is available. -->
 
 <!-- Identity panel remains clean and unobstructed. -->
 <g filter="url(#shadow)"><rect x="54" y="43" width="144" height="27" rx="13.5" fill="#ffe3eb"/></g>
