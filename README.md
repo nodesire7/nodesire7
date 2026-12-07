@@ -2,7 +2,6 @@
 
 <img src="./assets/profile-hero.svg" width="100%" alt="NODESIRE7 独立开发者个人介绍" />
 
-<img src="./assets/sakura-fall.svg" width="100%" alt="樱花花瓣循环飘落动画" />
 
 <a href="https://github.com/nodesire7">GitHub</a>　·　
 <a href="https://gbtgame.me">GBTGAME</a>　·　
