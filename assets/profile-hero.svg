@@ -1,14 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">NODESIRE7 — Sakura profile banner</title>
+<title id="title">NODESIRE7 — Profile banner</title>
 <desc id="desc">A pastel developer profile banner. Botanical sakura artwork will be added only as a verified local asset.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5f6"/><stop offset=".55" stop-color="#fffafd"/><stop offset="1" stop-color="#f3f0ff"/></linearGradient>
- <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fa"/><stop offset=".48" stop-color="#f5b2c5"/><stop offset="1" stop-color="#df789b"/></linearGradient>
- <linearGradient id="petalLight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffafd"/><stop offset="1" stop-color="#f2c2d0"/></linearGradient>
- <linearGradient id="branch" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#a97982"/><stop offset="1" stop-color="#d0a0a8"/></linearGradient>
  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#c77f9a" flood-opacity=".15"/></filter>
- <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
- <!-- Falling petal form used for the animated overlay. -->
  <g id="fallingPetal">
   <path d="M0 0 C-5-5 -10-13 -8-20 C-7-26 -2-29 1-24 C5-29 10-26 10-20 C11-12 5-4 0 0Z" fill="url(#petal)" stroke="#df8ca6" stroke-width=".8"/>
   <path d="M0-2Q2-12 2-22" fill="none" stroke="#d77d9d" stroke-width=".75" opacity=".62"/>
@@ -19,7 +14,7 @@
 <circle cx="1055" cy="65" r="112" fill="#ffe2eb" opacity=".58" filter="url(#soft)"/>
 <circle cx="1120" cy="238" r="128" fill="#e9e3ff" opacity=".56" filter="url(#soft)"/>
 
-<!-- Botanical artwork intentionally omitted until a local, verified image asset is available. -->
+<!-- Clean hero layout; no remote image references or broken decorative icons. -->
 
 <!-- Identity panel remains clean and unobstructed. -->
 <g filter="url(#shadow)"><rect x="54" y="43" width="144" height="27" rx="13.5" fill="#ffe3eb"/></g>
