@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+<title id="title">开发者资料</title><desc id="desc">四个横向信息栏，简洁白底灰线和粉色强调色。</desc>
+<rect width="1200" height="150" rx="4" fill="#ffffff" stroke="#e7e7e7"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif">
+ <path d="M300 16V134M600 16V134M900 16V134" stroke="#e8e8e8"/>
+ <rect x="0" y="0" width="300" height="4" fill="#f09199"/><rect x="300" y="0" width="300" height="4" fill="#f09199"/><rect x="600" y="0" width="300" height="4" fill="#f09199"/><rect x="900" y="0" width="300" height="4" fill="#f09199"/>
+ <g fill="#d7838c" font-size="12" letter-spacing="1.4">
+  <text x="24" y="38">01 / DEVELOPMENT</text><text x="324" y="38">02 / INTERESTS</text><text x="624" y="38">03 / ENGINEERING</text><text x="924" y="38">04 / PRINCIPLES</text>
+ </g>
+ <g fill="#333333" font-size="18" font-weight="600">
+  <text x="24" y="76">开发方向</text><text x="324" y="76">兴趣领域</text><text x="624" y="76">工程实践</text><text x="924" y="76">做事方式</text>
+ </g>
+ <g fill="#777777" font-size="13">
+  <text x="24" y="105">Python · TypeScript · Web</text><text x="324" y="105">PC 游戏 · 游戏移植 · 影视</text><text x="624" y="105">Docker · Linux · CI/CD</text><text x="924" y="105">自动化 · 稳定性 · 持续迭代</text>
+  <text x="24" y="126" font-size="11" fill="#aaaaaa">TOOLS &amp; APPLICATIONS</text><text x="324" y="126" font-size="11" fill="#aaaaaa">GAMES &amp; MEDIA</text><text x="624" y="126" font-size="11" fill="#aaaaaa">INFRASTRUCTURE</text><text x="924" y="126" font-size="11" fill="#aaaaaa">BUILD &amp; MAINTAIN</text>
+ </g>
+</g></svg>
