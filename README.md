@@ -26,7 +26,34 @@
 
 ## 开发方向　/　FOCUS
 
-<img src="./assets/development-focus.svg" width="100%" alt="产品工程、自动化系统、游戏工具、自托管基础设施四个开发方向" />
+<img src="./assets/section-focus.svg" width="100%" alt="开发方向栏目标题" />
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<img src="./assets/focus-product.svg" width="48" align="left" alt="产品工程" />
+<strong>产品工程</strong><br/>
+<sub>Web 平台 · 产品体验 · 工具构建</sub>
+</td>
+<td width="50%" valign="middle">
+<img src="./assets/focus-automation.svg" width="48" align="left" alt="自动化系统" />
+<strong>自动化系统</strong><br/>
+<sub>数据采集 · 工作流 · CI/CD</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+<img src="./assets/focus-gaming.svg" width="48" align="left" alt="游戏工具" />
+<strong>游戏工具</strong><br/>
+<sub>PC 游戏 · Windows 实用程序</sub>
+</td>
+<td width="50%" valign="middle">
+<img src="./assets/focus-infra.svg" width="48" align="left" alt="自托管基础设施" />
+<strong>自托管基础设施</strong><br/>
+<sub>Docker · Linux · 服务运维</sub>
+</td>
+</tr>
+</table>
 
 ## 精选项目　/　SUBJECTS
 
@@ -96,25 +123,25 @@
 </a>
 </div>
 
-<sub>贡献图由公开 GitHub 贡献记录生成。贡献统计遵循 GitHub 的归属规则；私有贡献是否显示取决于 GitHub 个人资料设置。</sub>
+<sub><sub>基于 GitHub 公开贡献记录；私有贡献的显示由个人资料隐私设置决定。</sub></sub>
 
-**GitHub 数据概览　/　PROFILE STATS**
-
-<div align="center">
-<a href="https://github.com/rowkavdev/GitHub-profile-stats">
-<img src="https://ghstats.dev/api/card?username=nodesire7&amp;theme=sakura&amp;size=compact&amp;compact_count=4&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;icon_color=e88eaa&amp;border_color=f3dce5&amp;border_radius=16&amp;hide=issues,followers" width="100%" alt="GitHub profile statistics for nodesire7" />
-</a>
-</div>
-
-**常用语言　/　LANGUAGE DISTRIBUTION**
+**开发概览　/　PROFILE OVERVIEW**
 
 <div align="center">
 <a href="https://github.com/rowkavdev/GitHub-profile-stats">
-<img src="https://ghstats.dev/api/langs?username=nodesire7&amp;theme=sakura&amp;layout=bar&amp;max_langs=6&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;border_color=f3dce5&amp;border_radius=16" width="100%" alt="GitHub language distribution for nodesire7" />
+<img src="https://ghstats.dev/api/card?username=nodesire7&amp;theme=default&amp;size=compact&amp;compact_count=4&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;icon_color=e88eaa&amp;border_color=f3dce5&amp;border_radius=16&amp;hide=issues,followers" width="100%" alt="GitHub profile statistics for nodesire7" />
 </a>
 </div>
 
-**近 30 天活动趋势　/　RECENT ACTIVITY**
+**语言分布　/　LANGUAGE MIX**
+
+<div align="center">
+<a href="https://github.com/rowkavdev/GitHub-profile-stats">
+<img src="https://ghstats.dev/api/langs?username=nodesire7&amp;theme=default&amp;layout=bar&amp;max_langs=6&amp;bg=fffafd&amp;text=514652&amp;title_color=d86f92&amp;border_color=f3dce5&amp;border_radius=16" width="100%" alt="GitHub language distribution for nodesire7" />
+</a>
+</div>
+
+**近期活跃趋势　/　RECENT ACTIVITY**
 
 <div align="center">
 <a href="https://github.com/rowkavdev/GitHub-profile-stats">
@@ -165,7 +192,7 @@ Product engineering · Automation systems · Game utilities · Self-hosted infra
 Python · JavaScript · TypeScript · C++ · Rust · React · Next.js · Node.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
 
 **GitHub activity**  
-Contribution calendar, profile statistics, language distribution, and recent activity trend are embedded as live SVG cards.
+Contribution calendar, profile overview, language distribution, and recent activity trend are embedded as live SVG charts.
 
 [GitHub repositories](https://github.com/nodesire7?tab=repositories) · [GBTGAME](https://gbtgame.me)
 
