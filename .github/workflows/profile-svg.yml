@@ -1,0 +1,44 @@
+name: Update profile SVG panels
+
+on:
+  schedule:
+    - cron: "23 1 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-svg.yml"
+      - "scripts/generate_profile_svgs.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-svg-update
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate SVG panels from GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile_svgs.py
+
+      - name: Commit updated SVG panels
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-stats.svg contribution-record.svg
+          if git diff --cached --quiet; then
+            echo "No profile SVG changes."
+            exit 0
+          fi
+          git commit -m "chore: update profile statistics SVGs"
+          git push
