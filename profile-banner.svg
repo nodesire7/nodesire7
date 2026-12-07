@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title desc">
-<title id="title">NODESIRE7</title><desc id="desc">简洁的个人主页标题，采用浅色背景和 Bangumi 风格的粉色强调色。</desc>
-<rect width="1200" height="210" rx="8" fill="#f7f7f7"/>
-<rect x="0" y="0" width="8" height="210" fill="#f09199"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="title desc">
+<title id="title">NODESIRE7</title><desc id="desc">统一浅色、简洁排版与粉色强调线的个人主页标题。</desc>
+<rect width="1200" height="190" rx="5" fill="#ffffff"/>
+<rect x="0" y="0" width="6" height="190" fill="#f09199"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif">
- <text x="56" y="92" font-size="54" font-weight="700" letter-spacing="1.5" fill="#333333">NODESIRE7</text>
- <rect x="58" y="112" width="54" height="3" fill="#f09199"/>
- <text x="58" y="151" font-size="20" fill="#555555">独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者</text>
- <text x="58" y="178" font-size="13" letter-spacing="1.1" fill="#999999">INDEPENDENT DEVELOPER · AUTOMATION · GAME TOOLS</text>
- <text x="1144" y="180" text-anchor="end" font-size="12" fill="#aaaaaa">BUILD / IMPROVE / REPEAT</text>
-</g>
-</svg>
+ <text x="54" y="83" font-size="52" font-weight="700" letter-spacing="1" fill="#333333">NODESIRE7</text>
+ <text x="56" y="119" font-size="19" fill="#555555">独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者</text>
+ <text x="56" y="150" font-size="12" letter-spacing="1.1" fill="#999999">INDEPENDENT DEVELOPER · AUTOMATION · GAME TOOLS</text>
+ <path d="M56 164H1144" stroke="#eeeeee" stroke-width="1"/>
+ <path d="M56 164H118" stroke="#f09199" stroke-width="3"/>
+ <text x="1144" y="184" text-anchor="end" font-size="10" fill="#aaaaaa">PROFILE / NODESIRE7</text>
+</g></svg>
