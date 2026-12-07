@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
 <title id="title">NODESIRE7 — Sakura profile banner</title>
-<desc id="desc">A pastel developer profile banner with a delicate cherry blossom branch, five-petal sakura flowers, unopened buds, and naturally drifting petals.</desc>
+<desc id="desc">A pastel developer profile banner using a detailed CC0 botanical cherry blossom branch illustration with naturally drifting petals.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5f6"/><stop offset=".55" stop-color="#fffafd"/><stop offset="1" stop-color="#f3f0ff"/></linearGradient>
  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8fa"/><stop offset=".48" stop-color="#f5b2c5"/><stop offset="1" stop-color="#df789b"/></linearGradient>
@@ -38,38 +38,11 @@
 <circle cx="1055" cy="65" r="112" fill="#ffe2eb" opacity=".58" filter="url(#soft)"/>
 <circle cx="1120" cy="238" r="128" fill="#e9e3ff" opacity=".56" filter="url(#soft)"/>
 
-<!-- Branch structure: one main bough with fine twigs; it stays behind the blossoms. -->
-<g fill="none" stroke="url(#branch)" stroke-linecap="round" stroke-linejoin="round">
- <path d="M875 296C930 244 966 194 1011 139C1054 87 1101 52 1188 8" stroke-width="5.2" opacity=".82"/>
- <path d="M962 202C930 165 908 133 888 94" stroke-width="2.7" opacity=".72"/>
- <path d="M1002 151C1051 150 1094 131 1135 98" stroke-width="2.8" opacity=".74"/>
- <path d="M1051 98C1043 65 1048 38 1064 12" stroke-width="2.3" opacity=".7"/>
- <path d="M1092 61C1120 69 1147 65 1174 49" stroke-width="2" opacity=".66"/>
- <path d="M927 245C902 235 885 217 872 195" stroke-width="1.9" opacity=".62"/>
- <path d="M986 171C973 145 970 120 978 96" stroke-width="1.8" opacity=".6"/>
-</g>
-
-<!-- Small sepals and buds give the blossoms a botanical anchor. -->
-<g>
- <use href="#bud" transform="translate(888 94) rotate(-28) scale(.8)"/>
- <use href="#bud" transform="translate(1135 98) rotate(54) scale(.72)"/>
- <use href="#bud" transform="translate(1064 13) rotate(18) scale(.7)"/>
- <use href="#bud" transform="translate(872 195) rotate(-38) scale(.62)"/>
- <use href="#bud" transform="translate(1174 49) rotate(62) scale(.58)"/>
-</g>
-
-<!-- Blossom clusters, with slight size and angle variation. -->
-<g>
- <use href="#sakuraFlower" transform="translate(888 94) rotate(-12) scale(1.02)"/>
- <use href="#sakuraFlower" transform="translate(978 96) rotate(18) scale(.78)"/>
- <use href="#sakuraFlower" transform="translate(1011 139) rotate(-8) scale(1.12)"/>
- <use href="#sakuraFlower" transform="translate(1135 98) rotate(24) scale(.92)"/>
- <use href="#sakuraFlower" transform="translate(1064 13) rotate(-15) scale(.72)"/>
- <use href="#sakuraFlower" transform="translate(1174 49) rotate(12) scale(.66)"/>
- <use href="#sakuraFlower" transform="translate(872 195) rotate(-20) scale(.62)"/>
-</g>
-
-<!-- Drifting petals stay in the right visual field so the name remains clear. -->
+<!-- Real botanical sakura branch artwork (CC0 source; see README attribution). -->
+<image href="https://freesvg.org/img/1553444947.png" x="805" y="-72" width="470" height="470" preserveAspectRatio="xMidYMid meet" opacity=".98"/>
+<!-- Soft depth wash keeps the botanical artwork integrated with the banner palette. -->
+<ellipse cx="1045" cy="170" rx="210" ry="145" fill="#fff4f7" opacity=".10"/>
+<!-- Animated loose petals drift around the photographic-style botanical branch; the name remains clear. -->
 <g opacity=".9">
  <g transform="translate(900 -36)"><use href="#fallingPetal" transform="rotate(-22) scale(.72)"/><animateTransform attributeName="transform" type="translate" values="900 -36;912 75;886 194;920 338" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="13s" begin="-3s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="-22;65;185;330" keyTimes="0;.34;.7;1" dur="8s" begin="-3s" repeatCount="indefinite"/></g>
  <g transform="translate(975 -42)"><use href="#fallingPetal" transform="rotate(34) scale(.9)"/><animateTransform attributeName="transform" type="translate" values="975 -42;954 74;990 205;960 340" keyTimes="0;.34;.7;1" calcMode="spline" keySplines=".35 0 .65 1;.35 0 .65 1;.35 0 .65 1" dur="16s" begin="-11s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="34;130;250;394" keyTimes="0;.34;.7;1" dur="10s" begin="-11s" repeatCount="indefinite"/></g>
