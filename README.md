@@ -24,6 +24,10 @@
 <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="30" height="30" alt="GitHub Actions" />
 </p>
 
+## 开发方向　/　FOCUS
+
+<img src="./assets/development-focus.svg" width="100%" alt="产品工程、自动化系统、游戏工具、自托管基础设施四个开发方向" />
+
 ## 精选项目　/　SUBJECTS
 
 <sub>PROJECT COLLECTION · 重点项目</sub>
@@ -80,7 +84,47 @@
 | **Infrastructure** | Docker · Linux · Nginx |
 | **Workflow** | Git · GitHub Actions · CI/CD · API Integration |
 
+## 开发活动　/　GITHUB ACTIVITY
+
+<img src="./assets/section-activity.svg" width="100%" alt="开发活动栏目标题" />
+
+**年度贡献日历　/　CONTRIBUTION CALENDAR**
+
+<div align="center">
+<a href="https://github.com/nodesire7">
+<img src="https://ghchart.rshah.org/e887a6/nodesire7" width="100%" alt="nodesire7 GitHub annual contribution calendar" />
+</a>
+</div>
+
+<sub>贡献图由公开 GitHub 贡献记录生成。贡献统计遵循 GitHub 的归属规则；私有贡献是否显示取决于 GitHub 个人资料设置。</sub>
+
+**GitHub 数据概览　/　PROFILE STATS**
+
+<div align="center">
+<a href="https://github.com/rowkavdev/GitHub-profile-stats">
+<img src="https://ghstats.dev/api/card?username=nodesire7&theme=sakura&size=compact&compact_count=4&bg=fffafd&text=514652&title_color=d86f92&icon_color=e88eaa&border_color=f3dce5&border_radius=16&hide=issues,followers" width="100%" alt="GitHub profile statistics for nodesire7" />
+</a>
+</div>
+
+**常用语言　/　LANGUAGE DISTRIBUTION**
+
+<div align="center">
+<a href="https://github.com/rowkavdev/GitHub-profile-stats">
+<img src="https://ghstats.dev/api/langs?username=nodesire7&theme=sakura&layout=bar&max_langs=6&bg=fffafd&text=514652&title_color=d86f92&border_color=f3dce5&border_radius=16" width="100%" alt="GitHub language distribution for nodesire7" />
+</a>
+</div>
+
+**近 30 天活动趋势　/　RECENT ACTIVITY**
+
+<div align="center">
+<a href="https://github.com/rowkavdev/GitHub-profile-stats">
+<img src="https://ghstats.dev/api/sparkline?username=nodesire7&days=30&width=800&height=120&line_color=e887a6&fill_color=fff0f5&bg=fffafd&hide_border=true&border_radius=12" width="100%" alt="GitHub activity trend over the last 30 days" />
+</a>
+</div>
+
 ## GBTGAME　/　PROJECT ECOSYSTEM
+
+<img src="./assets/section-ecosystem.svg" width="100%" alt="GBTGAME 项目生态栏目标题" />
 
 <div align="center">
 
@@ -108,13 +152,20 @@
 
 I build practical tools and services with a focus on usability, reliability, and long-term maintenance. My work spans automation, game utilities, web platforms, data workflows, and self-hosted infrastructure.
 
+**Featured work**
 - **GBT Online Cinema** — A self-hosted media platform for content discovery, playback, accounts, and danmaku.
 - **PanIndex** — Resource management and publishing workflows with Steam-related automation.
 - **60s** — Automated information collection and publishing with scheduled builds and caching.
 - **Game tools** — PC game utilities, trainers, and Windows workflow tools.
 
+**Development focus**  
+Product engineering · Automation systems · Game utilities · Self-hosted infrastructure
+
 **Technology**  
 Python · JavaScript · TypeScript · C++ · Rust · React · Next.js · Node.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
+
+**GitHub activity**  
+Contribution calendar, profile statistics, language distribution, and recent activity trend are embedded as live SVG cards.
 
 [GitHub repositories](https://github.com/nodesire7?tab=repositories) · [GBTGAME](https://gbtgame.me)
 
