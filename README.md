@@ -1,20 +1,20 @@
 <!-- NODESIRE7 · 中文优先 / English below -->
 
 <div align="center">
-  <img src="./profile-banner.svg" width="100%" alt="NODESIRE7 深色科技风主页横幅" />
-  <br/>
+  <img src="./profile-banner.svg" width="100%" alt="NODESIRE7 个人主页" />
+  <br/><br/>
   <strong>独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者</strong>
   <br/>
   <sub>Independent Developer · Automation Engineer · Builder of Gaming and Web Tools</sub>
   <br/><br/>
   <a href="https://github.com/nodesire7">GitHub 主页</a>
-  <span>　/　</span>
+  <span>　·　</span>
   <a href="https://gbtgame.me">GBTGAME 官方网站</a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=38bdf8&label=主页访问量" alt="主页访问量统计" />
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=主页访问量" alt="主页访问量" />
   <br/><br/>
   <a href="#中文">简体中文</a>
-  <span>　·　</span>
+  <span>　/　</span>
   <a href="#english">English</a>
 </div>
 
@@ -34,10 +34,10 @@
 
 **做事方式**　自动化重复流程、提升系统可靠性、持续迭代并解决真实问题
 
-## 项目矩阵
+## 项目展示
 
 <div align="center">
-  <img src="./project-showcase.svg" width="100%" alt="GBT 在线影院、PanIndex、60s 和游戏工具项目展示" />
+  <img src="./project-showcase.svg" width="100%" alt="精选项目卡片" />
 </div>
 
 <div align="center">
@@ -57,34 +57,34 @@
 ## 技术栈
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&perline=9" alt="Python、JavaScript、TypeScript、Node.js、React、Next.js、Docker、Linux、GitHub Actions、PostgreSQL、MySQL、Redis、Nginx" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&perline=9" alt="常用开发技术与工具" />
 </div>
 
 ## 开发数据
 
 <div align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github&locale=cn" alt="GitHub 统计数据" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&locale=cn" alt="常用编程语言" />
+  <img width="49%" height="195" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=f7f7f7&title_color=333333&icon_color=f09199&text_color=666666&rank_icon=github&locale=cn" alt="GitHub 统计数据" />
+  <img width="49%" height="195" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=f7f7f7&title_color=333333&text_color=666666&locale=cn" alt="常用编程语言" />
   <br/>
-  <img width="82%" src="https://streak-stats.demolab.com?user=nodesire7&theme=transparent&hide_border=true&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e&locale=zh_Hans" alt="GitHub 连续贡献统计" />
+  <img width="82%" height="170" src="https://streak-stats.demolab.com?user=nodesire7&theme=default&hide_border=true&background=F7F7F7&ring=F09199&fire=F09199&currStreakLabel=F09199&sideLabels=666666&dates=999999&sideNums=333333&currStreakNum=333333&locale=zh_Hans" alt="GitHub 连续贡献统计" />
 </div>
 
-## 贡献轨迹
+## 贡献记录
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" alt="GitHub 贡献贪吃蛇动画" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=贡献活动记录&bg_color=f7f7f7&color=666666&line=f09199&point=e47f8b&area=true&hide_border=true" alt="GitHub 贡献活动记录" />
   <br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=GitHub%20贡献活动趋势&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=f59e0b&area=true&hide_border=true" alt="GitHub 贡献活动趋势图" />
+  <img width="100%" src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" alt="GitHub 贡献轨迹动画" />
 </div>
 
-## GBTGAME 项目生态
+## GBTGAME
 
 <div align="center">
   <a href="https://gbtgame.me">
-    <img src="./GBTGAME-final.svg" width="176" height="36" alt="GBTGAME 官方动态 SVG 标志" />
+    <img src="./GBTGAME-final.svg" width="176" height="36" alt="GBTGAME 官方标志" />
   </a>
   <br/>
-  <sub>游戏资源、社区服务、自动化发布与内容平台</sub>
+  <sub>游戏资源 · 社区服务 · 自动化发布 · 内容平台</sub>
   <br/><br/>
   <a href="https://gbtgame.me">主站</a>
   <span>　·　</span>
@@ -126,6 +126,4 @@ Python · JavaScript · TypeScript · Node.js · React · Next.js · Docker · L
   <strong>Thanks for visiting.</strong>
   <br/>
   <sub>持续构建 · 持续改进 / Build · Improve · Repeat</sub>
-  <br/><br/>
-  <img src="./profile-banner.svg" width="100%" alt="NODESIRE7 profile banner" />
 </div>
