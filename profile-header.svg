@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="t d">
+<title id="t">NODESIRE7</title><desc id="d">PandaBangumi-inspired profile header, clean white layout with pink accent.</desc>
+<rect x="1" y="1" width="1198" height="228" rx="6" fill="#fff" stroke="#e5e5e5"/>
+<rect x="1" y="1" width="7" height="228" rx="3" fill="#f09199"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif">
+<text x="46" y="44" font-size="12" letter-spacing="2" fill="#d7838c">DEVELOPER PROFILE</text>
+<text x="44" y="105" font-size="54" font-weight="700" fill="#333">NODESIRE7</text>
+<text x="46" y="145" font-size="21" font-weight="600" fill="#444">独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者</text>
+<text x="46" y="177" font-size="15" fill="#888">Independent Developer · Automation Engineer · Game &amp; Web Tools</text>
+<path d="M46 198H1154" stroke="#e8e8e8"/><path d="M46 198H132" stroke="#f09199" stroke-width="3"/>
+<text x="1154" y="219" text-anchor="end" font-size="11" letter-spacing="1" fill="#aaa">PYTHON / WEB / AUTOMATION / GAMING</text>
+</g></svg>
