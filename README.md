@@ -1,110 +1,87 @@
-<div align="center">
+# NODESIRE7
 
-<img src="./profile-header.svg" width="100%" alt="NODESIRE7 个人主页头部" />
+**Independent developer · Product builder · Automation enthusiast**
 
-<p align="center"><a href="https://github.com/nodesire7"><img src="./links/link-github.svg" alt="GitHub 主页" /></a> <a href="https://gbtgame.me"><img src="./links/link-gbtgame.svg" alt="GBTGAME 官方网站" /></a> <a href="#english"><img src="./links/link-english.svg" alt="English" /></a></p>
+把想法转化为可长期使用的工具与服务，专注自动化开发、游戏工具、Web 平台和自托管服务。
 
-
-
-</div>
+[GitHub 主页](https://github.com/nodesire7) · [GBTGAME](https://gbtgame.me) · [全部公开项目](https://github.com/nodesire7?tab=repositories)
 
 ---
 
-## 关于我
+## About
 
-专注于把想法转化为可长期使用的工具与服务，主要涉及自动化开发、游戏工具、Web 平台、数据处理和自托管服务，重视实际体验、运行稳定性与持续维护。
+我关注的不只是功能能否实现，也包括产品是否容易使用、服务是否稳定，以及项目能否长期维护。日常工作覆盖从需求梳理、程序开发到自动化构建、部署和持续迭代。
 
-<div align="center">
-  <img src="./about-profile.svg" width="100%" alt="开发方向、兴趣领域、工程实践和做事方式" />
-</div>
+## Selected projects
 
-## 项目展示
+### GBT 在线影院
 
-<div align="center">
-  <img src="./project-showcase.svg" width="100%" alt="GBT 在线影院、PanIndex、60s 和游戏工具项目卡片" />
-</div>
+自托管影视平台，围绕内容检索、在线播放、账号体系和弹幕体验持续完善。
 
-<p align="center"><a href="https://tv.gbtgame.me"><img src="./links/link-cinema-site.svg" alt="访问 GBT 在线影院" /></a> <a href="https://github.com/nodesire7/GBT-Cinema"><img src="./links/link-cinema-repo.svg" alt="GBT 在线影院项目仓库" /></a></p>
-<p align="center"><a href="https://pan.gbtgame.me"><img src="./links/link-panindex-site.svg" alt="访问 PanIndex" /></a> <a href="https://github.com/nodesire7/panindex"><img src="./links/link-panindex-repo.svg" alt="PanIndex 项目仓库" /></a></p>
-<p align="center"><a href="https://github.com/nodesire7/60s"><img src="./links/link-60s-repo.svg" alt="60s 项目仓库" /></a> <a href="https://github.com/nodesire7?tab=repositories"><img src="./links/link-all-projects.svg" alt="全部公开项目" /></a></p>
+[访问平台](https://tv.gbtgame.me) · [查看源码](https://github.com/nodesire7/GBT-Cinema)
 
-## 技术栈
+### PanIndex
 
-<div align="center">
-  <img src="./tech-stack.svg" width="100%" alt="技术栈栏目标题" />
-</div>
+网盘资源管理与发布平台，整合 Steam 信息、资源管理和自动化发布流程。
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="42" height="42" alt="Python" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="42" height="42" alt="JavaScript" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="42" height="42" alt="TypeScript" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="42" height="42" alt="Node.js" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="42" height="42" alt="HTML" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="42" height="42" alt="CSS" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="42" height="42" alt="React" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="42" height="42" alt="Next.js" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="42" height="42" alt="Docker" />
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="42" height="42" alt="Linux" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Ubuntu-Dark.svg" width="42" height="42" alt="Ubuntu" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="42" height="42" alt="Git" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="42" height="42" alt="GitHub" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="42" height="42" alt="GitHub Actions" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="42" height="42" alt="PostgreSQL" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" width="42" height="42" alt="MySQL" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="42" height="42" alt="Redis" />
-  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Nginx.svg" width="42" height="42" alt="Nginx" />
-</p>
+[访问平台](https://pan.gbtgame.me) · [查看源码](https://github.com/nodesire7/panindex)
 
-## 开发数据
+### 60s
 
-<div align="center">
-  <img src="./profile-stats.svg" width="100%" alt="GitHub 开发数据与常用语言统计" />
-</div>
+自动化信息采集与内容发布项目，关注定时更新、缓存策略和 Pages 构建流程。
 
-## 贡献记录
+[查看源码](https://github.com/nodesire7/60s)
 
-<div align="center">
-  <img src="./contribution-record.svg" width="100%" alt="GitHub 过去一年贡献日历" />
-</div>
+### Game tools
 
-## GBTGAME 项目生态
+面向 PC 游戏的工具、修改器与自动化项目，包含独立游戏工具和 Windows 实用程序。
 
-<div align="center">
-  <img src="./gbtgame-section.svg" width="100%" alt="GBTGAME 项目生态介绍" />
-  <br/>
-  <a href="https://gbtgame.me"><img src="./GBTGAME-final.svg" width="176" height="36" alt="点击访问 GBTGAME 官方网站" /></a>
-</div>
+[SlotboundF1](https://github.com/nodesire7/SlotboundF1) · [Dawn of War 4 Trainer](https://github.com/nodesire7/DawnOfWar4Trainer) · [更多项目](https://github.com/nodesire7?tab=repositories)
 
-<p align="center"><a href="https://gbtgame.me"><img src="./links/link-main-site.svg" alt="访问 GBTGAME 主站" /></a> <a href="https://bbs.gbtgame.me"><img src="./links/link-community.svg" alt="访问 GBTGAME 社区" /></a> <a href="https://pan.gbtgame.me"><img src="./links/link-resource-platform.svg" alt="访问资源平台" /></a> <a href="https://tv.gbtgame.me"><img src="./links/link-online-cinema.svg" alt="访问在线影院" /></a></p>
+## Technology
+
+**Languages**  
+Python · JavaScript · TypeScript · C++ · Rust
+
+**Frontend & application**  
+HTML · CSS · React · Next.js · Node.js
+
+**Infrastructure & data**  
+Docker · Linux · Nginx · PostgreSQL · MySQL · Redis
+
+**Engineering**  
+Git · GitHub Actions · CI/CD · API integration · Self-hosting
+
+## GBTGAME ecosystem
+
+围绕游戏内容与社区服务构建的项目生态：
+
+[官方网站](https://gbtgame.me) · [玩家社区](https://bbs.gbtgame.me) · [资源平台](https://pan.gbtgame.me) · [在线影院](https://tv.gbtgame.me)
 
 ---
 
-<a id="english"></a>
+<details>
+<summary>English</summary>
 
-## English
+### Independent developer · Product builder
 
-Independent developer focused on building practical tools and services. My work covers automation, game utilities, web platforms, data workflows and self-hosted infrastructure, with an emphasis on usability, reliability and long-term maintenance.
+I build practical tools and services with a focus on usability, reliability, and long-term maintenance. My work spans automation, game utilities, web platforms, data workflows, and self-hosted infrastructure.
 
-- **Development:** Python, JavaScript / TypeScript, web applications and system integration
-- **Interests:** PC game utilities, game preservation, resource management and media platforms
-- **Engineering:** Docker, Linux, GitHub Actions, CI/CD, APIs and deployment
-- **Approach:** Automate repetitive work, improve reliability and iterate continuously
+### Featured work
 
-### Featured projects
-
-- **GBT Online Cinema** — A self-hosted media platform with playback, accounts and danmaku features.
+- **GBT Online Cinema** — A self-hosted media platform focused on discovery, playback, accounts, and danmaku.
 - **PanIndex** — Resource management and publishing workflows with Steam-related automation.
-- **60s** — Automated daily information collection and Pages publishing.
-- **Game tools** — Windows utilities, game trainers and workflow automation.
+- **60s** — Automated information collection and publishing with scheduled builds and caching.
+- **Game tools** — PC game utilities, trainers, and Windows workflow tools.
 
 ### Technology
 
-Python · JavaScript · TypeScript · Node.js · React · Next.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
+Python · JavaScript · TypeScript · C++ · Rust · React · Next.js · Node.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
 
-<div align="center">
-  **Thanks for visiting.**
-  <br/>
-  Build · Improve · Repeat
-</div>
+[GitHub repositories](https://github.com/nodesire7?tab=repositories) · [GBTGAME](https://gbtgame.me)
+
+</details>
+
+---
+
+<sub>Build useful things. Keep them reliable. Improve them continuously.</sub>
