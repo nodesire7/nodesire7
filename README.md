@@ -3,13 +3,13 @@
 <img src="./profile-header.svg" width="100%" alt="NODESIRE7 个人主页头部" />
 
 <p align="center">
-  <a href="https://github.com/nodesire7"><img src="https://img.shields.io/badge/GitHub-个人主页-555555?style=flat-square&logo=github&logoColor=white" alt="GitHub 主页" /></a>
-  <a href="https://gbtgame.me"><img src="https://img.shields.io/badge/GBTGAME-官方网站-f09199?style=flat-square&logo=googlechrome&logoColor=white" alt="GBTGAME 官方网站" /></a>
-  <a href="#english"><img src="https://img.shields.io/badge/English-英文版-888888?style=flat-square" alt="English" /></a>
+  <a href="https://github.com/nodesire7"><img src="./links/link-github.svg" alt="GitHub 主页" /></a>
+  <a href="https://gbtgame.me"><img src="./links/link-gbtgame.svg" alt="GBTGAME 官方网站" /></a>
+  <a href="#english"><img src="./links/link-english.svg" alt="English" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=主页访问量" alt="主页访问量" />
+  <a href="https://github.com/nodesire7"><img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=f09199&label=主页访问量" alt="点击访问 GitHub 主页查看访问量" /></a>
 </p>
 
 </div>
@@ -26,27 +26,22 @@
 
 ## 项目展示
 
+<div align="center">
+  <img src="./project-showcase.svg" width="100%" alt="GBT 在线影院、PanIndex、60s 和游戏工具项目卡片" />
+</div>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clapperboard.svg" width="30" height="30" alt="影视平台图标" />
-  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-kanban.svg" width="30" height="30" alt="资源管理图标" />
-  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/newspaper.svg" width="30" height="30" alt="资讯项目图标" />
-  <img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg" width="30" height="30" alt="游戏工具图标" />
+  <a href="https://tv.gbtgame.me"><img src="./links/link-cinema-site.svg" alt="访问 GBT 在线影院" /></a>
+  <a href="https://github.com/nodesire7/GBT-Cinema"><img src="./links/link-cinema-repo.svg" alt="GBT 在线影院项目仓库" /></a>
 </p>
-
-<div align="center">
-  <img src="./project-showcase.svg" width="100%" alt="四个统一尺寸的项目展示卡片" />
-</div>
-
-<div align="center">
-  <a href="https://tv.gbtgame.me">GBT 在线影院</a>　·　
-  <a href="https://github.com/nodesire7/GBT-Cinema">项目仓库</a>
-  <br/>
-  <a href="https://pan.gbtgame.me">PanIndex</a>　·　
-  <a href="https://github.com/nodesire7/panindex">项目仓库</a>
-  <br/>
-  <a href="https://github.com/nodesire7/60s">60s 项目仓库</a>　·　
-  <a href="https://github.com/nodesire7?tab=repositories">全部公开项目</a>
-</div>
+<p align="center">
+  <a href="https://pan.gbtgame.me"><img src="./links/link-panindex-site.svg" alt="访问 PanIndex" /></a>
+  <a href="https://github.com/nodesire7/panindex"><img src="./links/link-panindex-repo.svg" alt="PanIndex 项目仓库" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nodesire7/60s"><img src="./links/link-60s-repo.svg" alt="60s 项目仓库" /></a>
+  <a href="https://github.com/nodesire7?tab=repositories"><img src="./links/link-all-projects.svg" alt="全部公开项目" /></a>
+</p>
 
 ## 技术栈
 
@@ -94,14 +89,15 @@
 <div align="center">
   <img src="./gbtgame-section.svg" width="100%" alt="GBTGAME 项目生态介绍" />
   <br/>
-  <a href="https://gbtgame.me"><img src="./GBTGAME-final.svg" width="176" height="36" alt="GBTGAME 官方 Logo" /></a>
-  <p>
-    <a href="https://gbtgame.me">主站</a>　·　
-    <a href="https://bbs.gbtgame.me">社区</a>　·　
-    <a href="https://pan.gbtgame.me">资源平台</a>　·　
-    <a href="https://tv.gbtgame.me">在线影院</a>
-  </p>
+  <a href="https://gbtgame.me"><img src="./GBTGAME-final.svg" width="176" height="36" alt="点击访问 GBTGAME 官方网站" /></a>
 </div>
+
+<p align="center">
+  <a href="https://gbtgame.me"><img src="./links/link-main-site.svg" alt="访问 GBTGAME 主站" /></a>
+  <a href="https://bbs.gbtgame.me"><img src="./links/link-community.svg" alt="访问 GBTGAME 社区" /></a>
+  <a href="https://pan.gbtgame.me"><img src="./links/link-resource-platform.svg" alt="访问资源平台" /></a>
+  <a href="https://tv.gbtgame.me"><img src="./links/link-online-cinema.svg" alt="访问在线影院" /></a>
+</p>
 
 ---
 
@@ -118,10 +114,10 @@ Independent developer focused on building practical tools and services. My work 
 
 ### Featured projects
 
-- **GBT Online Cinema** — A self-hosted media platform with playback, accounts and danmaku features. [Website](https://tv.gbtgame.me) · [Repository](https://github.com/nodesire7/GBT-Cinema)
-- **PanIndex** — Resource management and publishing workflows with Steam-related automation. [Website](https://pan.gbtgame.me) · [Repository](https://github.com/nodesire7/panindex)
-- **60s** — Automated daily information collection and Pages publishing. [Repository](https://github.com/nodesire7/60s)
-- **Game tools** — Windows utilities, game trainers and workflow automation. [Explore repositories](https://github.com/nodesire7?tab=repositories)
+- **GBT Online Cinema** — A self-hosted media platform with playback, accounts and danmaku features.
+- **PanIndex** — Resource management and publishing workflows with Steam-related automation.
+- **60s** — Automated daily information collection and Pages publishing.
+- **Game tools** — Windows utilities, game trainers and workflow automation.
 
 ### Technology
 
