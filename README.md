@@ -7,10 +7,13 @@
 ### 独立开发者 · 自动化实践者 · 游戏与 Web 工具构建者
 *Independent Developer · Automation Engineer · Builder of Gaming and Web Tools*
 
-<p>
-  <a href="https://github.com/nodesire7"><img src="https://img.shields.io/badge/GitHub-nodesire7-172033?style=flat-square&logo=github&logoColor=white" alt="GitHub 主页" /></a>
-  <a href="https://gbtgame.me"><img src="https://img.shields.io/badge/GBTGAME-官方网站-164e63?style=flat-square&logo=googlechrome&logoColor=white" alt="GBTGAME 官方网站" /></a>
-  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=flat-square&color=2563eb&label=访问量" alt="主页访问量" />
+<p align="center">
+  <a href="https://github.com/nodesire7"><img src="https://img.shields.io/badge/GitHub-nodesire7-172033?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 主页" /></a>
+  <a href="https://gbtgame.me"><img src="https://img.shields.io/badge/GBTGAME-官方网站-164e63?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GBTGAME 官方网站" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nodesire7&style=for-the-badge&color=2563eb&label=主页访问量" alt="主页访问量统计" />
 </p>
 
 [中文](#中文) · [English](#english)
