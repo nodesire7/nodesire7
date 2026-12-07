@@ -14,15 +14,7 @@
 
 专注于自动化开发、游戏工具、Web 平台与自托管服务。把想法变成真正可用、可持续维护的产品，关注体验、稳定性与长期迭代。
 
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="30" height="30" alt="Python" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="30" height="30" alt="TypeScript" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="30" height="30" alt="React" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="30" height="30" alt="Docker" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="30" height="30" alt="Linux" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="30" height="30" alt="PostgreSQL" />
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="30" height="30" alt="GitHub Actions" />
-</p>
+
 
 ## 开发方向　/　FOCUS
 
