@@ -79,27 +79,14 @@
 
 ## 开发数据
 
-<table width="100%" border="0" cellpadding="5" cellspacing="0">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=333333&icon_color=f09199&text_color=666666&rank_icon=github&locale=cn" width="100%" height="195" alt="GitHub 统计数据" />
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&title_color=333333&text_color=666666&locale=cn" width="100%" height="195" alt="常用编程语言" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=nodesire7&theme=default&hide_border=true&background=FFFFFF&ring=F09199&fire=F09199&currStreakLabel=F09199&sideLabels=666666&dates=999999&sideNums=333333&currStreakNum=333333&locale=zh_Hans" width="82%" alt="GitHub 连续贡献统计" />
+  <img src="./profile-stats.svg" width="100%" alt="GitHub 开发数据与常用语言统计" />
 </div>
 
 ## 贡献记录
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=贡献活动记录&bg_color=ffffff&color=666666&line=f09199&point=e47f8b&area=true&hide_border=true" width="100%" alt="GitHub 贡献活动记录" />
-  <br/>
-  <img src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub 贡献轨迹动画" />
+  <img src="./contribution-record.svg" width="100%" alt="GitHub 过去一年贡献日历" />
 </div>
 
 ## GBTGAME 项目生态
