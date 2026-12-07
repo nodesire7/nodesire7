@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="t d">
+<title id="t">GBTGAME ecosystem section</title><desc id="d">Sakura-themed section heading for the GBTGAME services.</desc>
+<rect width="1200" height="112" rx="20" fill="#fff5f8"/><rect width="8" height="112" rx="4" fill="#ed8eaa"/>
+<g transform="translate(40 28)" fill="none" stroke="#df7d9c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="48" height="48" rx="12"/><path d="M13 17h22M13 25h22M13 33h14"/></g>
+<text x="112" y="48" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="26" font-weight="700" fill="#4b3c48">GBTGAME 项目生态</text>
+<text x="112" y="76" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#bd7890">COMMUNITY · RESOURCES · MEDIA · SERVICES</text>
+<g fill="#f0a1b7"><circle cx="1090" cy="56" r="24" opacity=".22"/><circle cx="1130" cy="56" r="17" opacity=".42"/><circle cx="1160" cy="56" r="10" opacity=".72"/></g>
+</svg>
