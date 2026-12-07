@@ -26,7 +26,7 @@
 
 <a id="中文"></a>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" width="22" height="22" alt="Markdown" /> 关于我
+## 关于我
 
 我喜欢把想法变成真正能用的工具和服务。从自动化脚本、游戏工具，到 Web 平台、数据采集与部署系统，我关注的不只是“能运行”，还包括稳定性、效率和长期维护。
 
@@ -35,7 +35,7 @@
 - **工程实践：** Docker、Linux、GitHub Actions、CI/CD、API 与服务部署
 - **做事方式：** 自动化重复流程、提升系统可靠性、持续迭代并解决真实问题
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub" /> 重点项目
+## 重点项目
 
 <table>
   <tr>
@@ -68,34 +68,34 @@
   </tr>
 </table>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/devicon/devicon-original.svg" width="22" height="22" alt="Devicon" /> 技术栈
+## 技术栈
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,html,css,react,nextjs,docker,linux,ubuntu,git,github,githubactions,postgres,mysql,redis,nginx&perline=9" alt="Python, JavaScript, TypeScript, Node.js, React, Next.js, Docker, Linux, GitHub Actions, PostgreSQL, MySQL, Redis and Nginx" />
 </div>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub" /> GitHub 数据面板
+## GitHub 数据面板
 
 <div align="center">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github" alt="GitHub 统计数据" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="常用编程语言" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github&locale=cn" alt="GitHub 统计数据" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&locale=cn" alt="常用编程语言" />
 </div>
 
 <div align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=nodesire7&theme=transparent&hide_border=true&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e" alt="GitHub 连续贡献统计" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=nodesire7&theme=transparent&hide_border=true&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8&sideLabels=c9d1d9&dates=8b949e&locale=zh_Hans" alt="GitHub 连续贡献统计" />
 </div>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub" /> 贡献动态
+## 贡献动态
 
 <div align="center">
   <img width="96%" src="https://raw.githubusercontent.com/nodesire7/nodesire7/output/github-contribution-grid-snake.svg" alt="GitHub 贡献贪吃蛇动画" />
 </div>
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=f59e0b&area=true&hide_border=true" alt="GitHub 贡献活动图" />
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=nodesire7&custom_title=GitHub%20贡献活动趋势&bg_color=0d1117&color=c9d1d9&line=38bdf8&point=f59e0b&area=true&hide_border=true" alt="GitHub 贡献活动图" />
 </div>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" width="22" height="22" alt="Web" /> 项目入口
+## 项目入口
 
 <p align="center">
   <a href="https://gbtgame.me"><img src="https://img.shields.io/badge/GBTGAME-主站-111827?style=for-the-badge" alt="GBTGAME 主站" /></a>
@@ -108,7 +108,7 @@
 
 <a id="english"></a>
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" width="22" height="22" alt="Markdown" /> English
+## English
 
 I'm an independent developer who enjoys turning ideas into practical tools and services. My work spans automation, game utilities, web platforms, data workflows and self-hosted infrastructure. I care about reliability, efficiency and maintainability—not just getting things to run.
 
