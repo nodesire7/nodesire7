@@ -2,6 +2,8 @@
 
 <img src="./assets/profile-hero.svg" width="100%" alt="NODESIRE7 独立开发者个人介绍" />
 
+<img src="./assets/sakura-fall.svg" width="100%" alt="樱花花瓣循环飘落动画" />
+
 <a href="https://github.com/nodesire7">GitHub</a>　·　
 <a href="https://gbtgame.me">GBTGAME</a>　·　
 <a href="https://github.com/nodesire7?tab=repositories">全部项目</a>
@@ -48,46 +50,49 @@
 
 ## 精选项目　/　SUBJECTS
 
-<sub>PROJECT COLLECTION · 重点项目</sub>
+<sub>PROJECT COLLECTION · SELECTED WORK</sub>
 
 <p>
-<a href="https://tv.gbtgame.me"><img align="left" src="./assets/project-cinema.svg" width="180" alt="GBT 在线影院项目插画" /></a>
+<a href="https://tv.gbtgame.me"><img align="left" src="./assets/project-cinema.svg" width="220" alt="GBT 在线影院：影视发现与播放界面插画" /></a>
 <strong><a href="https://tv.gbtgame.me">GBT 在线影院</a></strong><br/>
-<sub>MEDIA PLATFORM · 媒体平台</sub><br/>
-影视内容检索与在线播放平台，持续完善账号体系、播放体验和弹幕服务。<br/>
-<a href="https://tv.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/GBT-Cinema">项目源码 ↗</a>
+<sub>01 · MEDIA PLATFORM</sub><br/>
+聚合影视发现与在线播放体验，支持多源搜索、HLS 播放、IPTV、观看历史与 PWA。围绕账号体系、播放器和弹幕服务持续迭代。<br/>
+<sub>STACK · Next.js 16 / TypeScript / ArtPlayer / hls.js</sub><br/>
+<a href="https://tv.gbtgame.me">访问产品 ↗</a>　·　<a href="https://github.com/nodesire7/GBT-Cinema">查看源码 ↗</a>
 </p>
 <br clear="left"/>
 
 ---
 
 <p>
-<a href="https://pan.gbtgame.me"><img align="left" src="./assets/project-panindex.svg" width="180" alt="PanIndex 项目插画" /></a>
+<a href="https://pan.gbtgame.me"><img align="left" src="./assets/project-panindex.svg" width="220" alt="PanIndex：资源管理后台界面插画" /></a>
 <strong><a href="https://pan.gbtgame.me">PanIndex</a></strong><br/>
-<sub>RESOURCE SYSTEM · 资源管理</sub><br/>
-网盘资源管理与发布平台，整合 Steam 信息、资源工作流和自动化发布。<br/>
-<a href="https://pan.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/panindex">项目源码 ↗</a>
+<sub>02 · RESOURCE MANAGEMENT</sub><br/>
+游戏资源分享与管理平台，整合资源发布、收藏评分、评论、全文搜索、GOG 游戏库及 Steam 自动化发布工作流。<br/>
+<sub>STACK · Next.js / React / TypeScript / Tailwind CSS / Express / PostgreSQL</sub><br/>
+<a href="https://pan.gbtgame.me">访问产品 ↗</a>　·　<a href="https://github.com/nodesire7/panindex">查看源码 ↗</a>
 </p>
 <br clear="left"/>
 
 ---
 
 <p>
-<a href="https://github.com/nodesire7/60s"><img align="left" src="./assets/project-60s.svg" width="180" alt="60s 项目插画" /></a>
+<a href="https://github.com/nodesire7/60s"><img align="left" src="./assets/project-60s.svg" width="220" alt="60s：自动化新闻采集与发布界面插画" /></a>
 <strong><a href="https://github.com/nodesire7/60s">60s</a></strong><br/>
-<sub>DATA AUTOMATION · 数据自动化</sub><br/>
-自动化信息采集与内容发布，围绕定时更新、缓存策略和 Pages 构建持续迭代。<br/>
-<a href="https://github.com/nodesire7/60s">项目源码 ↗</a>
+<sub>03 · DATA AUTOMATION</sub><br/>
+每日热点聚合、中文语音播报、RSS 与 WebP 分享卡片。通过定时工作流完成数据检查、生成、部署和线上完整性校验。<br/>
+<sub>STACK · Python / Selenium / Edge TTS / GitHub Actions / Pages</sub><br/>
+<a href="https://60s.gbtgame.me">访问产品 ↗</a>　·　<a href="https://github.com/nodesire7/60s">查看源码 ↗</a>
 </p>
 <br clear="left"/>
 
 ---
 
 <p>
-<a href="https://github.com/nodesire7?tab=repositories"><img align="left" src="./assets/project-games.svg" width="180" alt="游戏工具项目插画" /></a>
+<a href="https://github.com/nodesire7?tab=repositories"><img align="left" src="./assets/project-games.svg" width="220" alt="游戏工具与 Windows 实用程序插画" /></a>
 <strong>游戏工具与 Windows 实用程序</strong><br/>
-<sub>PC GAME UTILITIES · 游戏工具</sub><br/>
-面向 PC 游戏的工具、修改器与自动化项目，覆盖游戏体验优化和桌面效率工具。<br/>
+<sub>04 · PC GAME UTILITIES</sub><br/>
+面向 PC 游戏的工具、修改器与桌面效率软件，持续维护独立游戏工具和自动化工作流。<br/>
 <a href="https://github.com/nodesire7/SlotboundF1">SlotboundF1</a>　·　<a href="https://github.com/nodesire7/DawnOfWar4Trainer">Dawn of War 4 Trainer</a>　·　<a href="https://github.com/nodesire7?tab=repositories">全部项目 ↗</a>
 </p>
 <br clear="left"/>
@@ -96,50 +101,23 @@
 
 <img src="./assets/section-toolbox.svg" width="100%" alt="技术栈栏目标题" />
 
-**01　开发语言　/　LANGUAGES**
+<sub>LANGUAGES</sub>
 
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="28" height="28" alt="Python" /> Python　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="28" height="28" alt="JavaScript" /> JavaScript　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="28" height="28" alt="TypeScript" /> TypeScript　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="28" height="28" alt="Rust" /> Rust　C++
-</p>
+![Python](https://img.shields.io/badge/Python-e887a6?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-e887a6?style=flat&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-e887a6?style=flat&logo=typescript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-e887a6?style=flat&logo=cplusplus&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-e887a6?style=flat&logo=rust&logoColor=white)
 
-**02　前端与应用　/　FRONTEND & APPLICATION**
+<sub>APPLICATION DEVELOPMENT</sub>
 
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="28" height="28" alt="HTML" /> HTML　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="28" height="28" alt="CSS" /> CSS　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="28" height="28" alt="React" /> React　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="28" height="28" alt="Next.js" /> Next.js　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="28" height="28" alt="Node.js" /> Node.js
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-e887a6?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-e887a6?style=flat&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-e887a6?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-e887a6?style=flat&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-e887a6?style=flat&logo=nodedotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-e887a6?style=flat&logo=flutter&logoColor=white)
 
-**03　数据存储　/　DATA**
+<sub>DATA & SEARCH</sub>
 
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="28" height="28" alt="PostgreSQL" /> PostgreSQL　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" width="28" height="28" alt="MySQL" /> MySQL　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="28" height="28" alt="Redis" /> Redis
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-e887a6?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-e887a6?style=flat&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-e887a6?style=flat&logo=redis&logoColor=white) ![Meilisearch](https://img.shields.io/badge/Meilisearch-e887a6?style=flat&logo=meilisearch&logoColor=white)
 
-**04　基础设施　/　INFRASTRUCTURE**
+<sub>INFRASTRUCTURE & DELIVERY</sub>
 
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="28" height="28" alt="Docker" /> Docker　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="28" height="28" alt="Linux" /> Linux　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Nginx.svg" width="28" height="28" alt="Nginx" /> Nginx
-</p>
+![Docker](https://img.shields.io/badge/Docker-e887a6?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-e887a6?style=flat&logo=linux&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-e887a6?style=flat&logo=nginx&logoColor=white) ![Git](https://img.shields.io/badge/Git-e887a6?style=flat&logo=git&logoColor=white) ![GitHub_Actions](https://img.shields.io/badge/GitHub_Actions-e887a6?style=flat&logo=githubactions&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-e887a6?style=flat&logo=selenium&logoColor=white)
 
-**05　工程工具　/　ENGINEERING**
-
-<p>
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="28" height="28" alt="Git" /> Git　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="28" height="28" alt="GitHub" /> GitHub　
-<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="28" height="28" alt="GitHub Actions" /> GitHub Actions
-</p>
-
-<sub>API Integration · CI/CD · Self-hosting</sub>
+<sub>技术分类依据公开项目 README 与实际项目使用情况整理；图标统一使用 SVG 徽章样式。</sub>
 
 ## GitHub 数据　/　PROFILE STATS
 
