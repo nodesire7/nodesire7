@@ -77,8 +77,8 @@
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="22" height="22" alt="GitHub" /> GitHub 数据面板
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github" alt="GitHub 统计数据" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="常用编程语言" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=nodesire7&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github" alt="GitHub 统计数据" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nodesire7&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="常用编程语言" />
 </div>
 
 <div align="center">
