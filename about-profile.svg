@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-labelledby="t d">
-<title id="t">关于我</title><desc id="d">Four profile information cards in PandaBangumi style.</desc>
-<rect x="1" y="1" width="1198" height="188" rx="5" fill="#fff" stroke="#e5e5e5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="166" viewBox="0 0 1200 166" role="img" aria-labelledby="t d">
+<title id="t">个人资料</title><desc id="d">Four consistent profile information columns.</desc>
+<rect x="1" y="1" width="1198" height="164" rx="5" fill="#fff" stroke="#e5e5e5"/>
+<path d="M300 14V152M600 14V152M900 14V152" stroke="#e8e8e8"/>
+<g fill="#f09199"><rect x="1" y="1" width="298" height="4"/><rect x="301" y="1" width="298" height="4"/><rect x="601" y="1" width="298" height="4"/><rect x="901" y="1" width="298" height="4"/></g>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif">
-<path d="M300 15V175M600 15V175M900 15V175" stroke="#e8e8e8"/>
-<g fill="#f09199"><rect x="1" y="1" width="299" height="4"/><rect x="301" y="1" width="299" height="4"/><rect x="601" y="1" width="299" height="4"/><rect x="901" y="1" width="298" height="4"/></g>
-<g fill="#d7838c" font-size="11" letter-spacing="1.4"><text x="24" y="34">01 / DEVELOPMENT</text><text x="324" y="34">02 / INTERESTS</text><text x="624" y="34">03 / ENGINEERING</text><text x="924" y="34">04 / APPROACH</text></g>
-<g fill="#333" font-size="20" font-weight="600"><text x="24" y="76">开发方向</text><text x="324" y="76">兴趣领域</text><text x="624" y="76">工程实践</text><text x="924" y="76">做事方式</text></g>
-<g fill="#777" font-size="14"><text x="24" y="111">Python · TypeScript · Web</text><text x="324" y="111">PC 游戏 · 移植 · 影视</text><text x="624" y="111">Docker · Linux · CI/CD</text><text x="924" y="111">自动化 · 稳定性 · 迭代</text></g>
-<g fill="#aaa" font-size="11"><text x="24" y="145">TOOLS &amp; APPLICATIONS</text><text x="324" y="145">GAMES &amp; MEDIA</text><text x="624" y="145">INFRASTRUCTURE</text><text x="924" y="145">BUILD &amp; MAINTAIN</text></g>
+<g fill="#d7838c" font-size="11" letter-spacing="1.2"><text x="22" y="32">01 / DEVELOPMENT</text><text x="322" y="32">02 / INTERESTS</text><text x="622" y="32">03 / ENGINEERING</text><text x="922" y="32">04 / APPROACH</text></g>
+<g fill="#333" font-size="19" font-weight="600"><text x="22" y="69">开发方向</text><text x="322" y="69">兴趣领域</text><text x="622" y="69">工程实践</text><text x="922" y="69">做事方式</text></g>
+<g fill="#666" font-size="13"><text x="22" y="100">Python · TypeScript · Web</text><text x="322" y="100">PC 游戏 · 游戏移植 · 影视</text><text x="622" y="100">Docker · Linux · CI/CD</text><text x="922" y="100">自动化 · 稳定性 · 迭代</text></g>
+<g fill="#aaa" font-size="10"><text x="22" y="130">TOOLS &amp; APPLICATIONS</text><text x="322" y="130">GAMES &amp; MEDIA</text><text x="622" y="130">INFRASTRUCTURE</text><text x="922" y="130">BUILD &amp; MAINTAIN</text></g>
 </g></svg>
