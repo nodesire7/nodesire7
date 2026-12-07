@@ -94,13 +94,52 @@
 
 ## 技术栈　/　TOOLBOX
 
-| 方向 | 技术 |
-|:--|:--|
-| **Languages** | Python · JavaScript · TypeScript · C++ · Rust |
-| **Frontend** | HTML · CSS · React · Next.js · Node.js |
-| **Data** | PostgreSQL · MySQL · Redis |
-| **Infrastructure** | Docker · Linux · Nginx |
-| **Workflow** | Git · GitHub Actions · CI/CD · API Integration |
+<img src="./assets/section-toolbox.svg" width="100%" alt="技术栈栏目标题" />
+
+**01　开发语言　/　LANGUAGES**
+
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="28" height="28" alt="Python" /> Python　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" width="28" height="28" alt="JavaScript" /> JavaScript　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="28" height="28" alt="TypeScript" /> TypeScript　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Rust.svg" width="28" height="28" alt="Rust" /> Rust　C++
+</p>
+
+**02　前端与应用　/　FRONTEND & APPLICATION**
+
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" width="28" height="28" alt="HTML" /> HTML　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" width="28" height="28" alt="CSS" /> CSS　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="28" height="28" alt="React" /> React　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NextJS-Dark.svg" width="28" height="28" alt="Next.js" /> Next.js　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/NodeJS-Dark.svg" width="28" height="28" alt="Node.js" /> Node.js
+</p>
+
+**03　数据存储　/　DATA**
+
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="28" height="28" alt="PostgreSQL" /> PostgreSQL　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/MySQL-Dark.svg" width="28" height="28" alt="MySQL" /> MySQL　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Redis-Dark.svg" width="28" height="28" alt="Redis" /> Redis
+</p>
+
+**04　基础设施　/　INFRASTRUCTURE**
+
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="28" height="28" alt="Docker" /> Docker　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="28" height="28" alt="Linux" /> Linux　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Nginx.svg" width="28" height="28" alt="Nginx" /> Nginx
+</p>
+
+**05　工程工具　/　ENGINEERING**
+
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" width="28" height="28" alt="Git" /> Git　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" width="28" height="28" alt="GitHub" /> GitHub　
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="28" height="28" alt="GitHub Actions" /> GitHub Actions
+</p>
+
+<sub>API Integration · CI/CD · Self-hosting</sub>
 
 ## GitHub 数据　/　PROFILE STATS
 
@@ -160,7 +199,7 @@ I build practical tools and services with a focus on usability, reliability, and
 Product engineering · Automation systems · Game utilities · Self-hosted infrastructure
 
 **Technology**  
-Python · JavaScript · TypeScript · C++ · Rust · React · Next.js · Node.js · Docker · Linux · PostgreSQL · MySQL · Redis · GitHub Actions
+Languages · Frontend & Application · Data · Infrastructure · Engineering tools
 
 **GitHub profile**  
 Live public repository, star, and follower badges. Contribution history is shown by GitHub’s native profile activity section.
