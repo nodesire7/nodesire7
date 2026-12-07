@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-labelledby="t d">
+<title id="t">Game tools</title><desc id="d">Original pastel illustration of a game controller and utility panel.</desc>
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#fff0d9"/><stop offset="1" stop-color="#ffe4d2"/></linearGradient><filter id="s"><feDropShadow dy="7" stdDeviation="8" flood-color="#b78b6e" flood-opacity=".16"/></filter></defs>
+<rect width="420" height="250" rx="24" fill="url(#a)"/><circle cx="354" cy="52" r="48" fill="#fff" opacity=".5"/>
+<g filter="url(#s)"><path d="M105 100c5-30 24-42 49-42h112c25 0 44 12 49 42l15 62c5 22-16 35-33 22l-40-31h-94l-40 31c-17 13-38 0-33-22z" fill="#fff"/><path d="M149 102v42m-21-21h42" stroke="#f2a66f" stroke-width="10" stroke-linecap="round"/><circle cx="259" cy="112" r="8" fill="#e88da5"/><circle cx="280" cy="133" r="8" fill="#9e9de0"/><circle cx="280" cy="91" r="8" fill="#8fc8b7"/></g>
+<text x="210" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#a87959">PC GAME UTILITIES</text></svg>
