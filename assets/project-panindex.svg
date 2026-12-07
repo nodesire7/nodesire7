@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-labelledby="t d">
+<title id="t">PanIndex</title><desc id="d">Original pastel illustration of organized files and resource folders.</desc>
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#e9e9ff"/><stop offset="1" stop-color="#dfe9ff"/></linearGradient><filter id="s"><feDropShadow dy="7" stdDeviation="8" flood-color="#777db4" flood-opacity=".16"/></filter></defs>
+<rect width="420" height="250" rx="24" fill="url(#a)"/><circle cx="350" cy="45" r="56" fill="#fff" opacity=".5"/>
+<g filter="url(#s)"><path d="M91 77a15 15 0 0 1 15-15h73l22 22h112a15 15 0 0 1 15 15v88a15 15 0 0 1-15 15H106a15 15 0 0 1-15-15z" fill="#fff"/><rect x="112" y="106" width="196" height="73" rx="11" fill="#f0efff"/>
+<rect x="129" y="122" width="45" height="42" rx="8" fill="#b8b7f1"/><rect x="185" y="122" width="45" height="42" rx="8" fill="#f3b5ca"/><rect x="241" y="122" width="45" height="42" rx="8" fill="#a9d6d1"/>
+<path d="M151 136v14m-7-7h14M207 136v14m-7-7h14M263 136v14m-7-7h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<text x="210" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#686caa">RESOURCE SYSTEM</text></svg>
