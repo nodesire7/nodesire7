@@ -1,12 +1,10 @@
 <div align="center">
 
-# NODESIRE7
+<img src="./assets/profile-hero.svg" width="100%" alt="NODESIRE7 独立开发者个人介绍" />
 
-**Independent Developer · Product Builder**
-
-把想法变成真正可用、可持续维护的产品。
-
-[GitHub](https://github.com/nodesire7)　·　[GBTGAME](https://gbtgame.me)　·　[全部项目](https://github.com/nodesire7?tab=repositories)
+<a href="https://github.com/nodesire7">GitHub</a>　·　
+<a href="https://gbtgame.me">GBTGAME</a>　·　
+<a href="https://github.com/nodesire7?tab=repositories">全部项目</a>
 
 </div>
 
@@ -14,63 +12,65 @@
 
 ## 关于我　/　ABOUT
 
-专注于自动化开发、游戏工具、Web 平台与自托管服务。从功能实现到部署维护，关注产品体验、工程质量和长期可用性。
+专注于自动化开发、游戏工具、Web 平台与自托管服务。把想法变成真正可用、可持续维护的产品，关注体验、稳定性与长期迭代。
 
-<sub>DEVELOPMENT</sub>　Python · TypeScript · C++ · Rust  
-<sub>ENGINEERING</sub>　Web · Automation · Docker · Linux · CI/CD
+<p>
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Python-Dark.svg" width="30" height="30" alt="Python" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" width="30" height="30" alt="TypeScript" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" width="30" height="30" alt="React" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="30" height="30" alt="Docker" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" width="30" height="30" alt="Linux" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" width="30" height="30" alt="PostgreSQL" />
+<img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/GithubActions-Dark.svg" width="30" height="30" alt="GitHub Actions" />
+</p>
 
-## 精选项目　/　FEATURED WORK
+## 精选项目　/　SUBJECTS
 
-以项目条目（Subject）方式呈现重点作品：先识别项目，再了解它解决的问题，最后选择访问产品或查看源码。
+<sub>PROJECT COLLECTION · 重点项目</sub>
 
-<table>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://tv.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/clapperboard.svg" width="48" height="48" alt="Cinema" /></a>
-</td>
-<td valign="middle">
-<sub>01　·　MEDIA PLATFORM</sub><br/>
+<p>
+<a href="https://tv.gbtgame.me"><img align="left" src="./assets/project-cinema.svg" width="180" alt="GBT 在线影院项目插画" /></a>
 <strong><a href="https://tv.gbtgame.me">GBT 在线影院</a></strong><br/>
+<sub>MEDIA PLATFORM · 媒体平台</sub><br/>
 影视内容检索与在线播放平台，持续完善账号体系、播放体验和弹幕服务。<br/>
-<sub><a href="https://tv.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/GBT-Cinema">GitHub 源码 ↗</a></sub>
-</td>
-</tr>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://pan.gbtgame.me"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/folder-kanban.svg" width="48" height="48" alt="Resource management" /></a>
-</td>
-<td valign="middle">
-<sub>02　·　RESOURCE MANAGEMENT</sub><br/>
-<strong><a href="https://pan.gbtgame.me">PanIndex</a></strong><br/>
-网盘资源管理与发布平台，整合 Steam 信息、资源工作流和自动化发布。<br/>
-<sub><a href="https://pan.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/panindex">GitHub 源码 ↗</a></sub>
-</td>
-</tr>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/nodesire7/60s"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/newspaper.svg" width="48" height="48" alt="Information automation" /></a>
-</td>
-<td valign="middle">
-<sub>03　·　DATA AUTOMATION</sub><br/>
-<strong><a href="https://github.com/nodesire7/60s">60s</a></strong><br/>
-自动化信息采集与内容发布，围绕定时更新、缓存策略和 Pages 构建持续迭代。<br/>
-<sub><a href="https://github.com/nodesire7/60s">GitHub 源码 ↗</a></sub>
-</td>
-</tr>
-<tr>
-<td width="92" align="center" valign="middle">
-<a href="https://github.com/nodesire7?tab=repositories"><img src="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/gamepad-2.svg" width="48" height="48" alt="Game tools" /></a>
-</td>
-<td valign="middle">
-<sub>04　·　PC GAME UTILITIES</sub><br/>
-<strong>游戏工具与 Windows 实用程序</strong><br/>
-面向 PC 游戏的工具、修改器与自动化项目，覆盖游戏体验优化和桌面效率工具。<br/>
-<sub><a href="https://github.com/nodesire7/SlotboundF1">SlotboundF1</a>　·　<a href="https://github.com/nodesire7/DawnOfWar4Trainer">Dawn of War 4 Trainer</a>　·　<a href="https://github.com/nodesire7?tab=repositories">更多项目 ↗</a></sub>
-</td>
-</tr>
-</table>
+<a href="https://tv.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/GBT-Cinema">项目源码 ↗</a>
+</p>
+<br clear="left"/>
 
-## 技术栈　/　TECHNOLOGY
+---
+
+<p>
+<a href="https://pan.gbtgame.me"><img align="left" src="./assets/project-panindex.svg" width="180" alt="PanIndex 项目插画" /></a>
+<strong><a href="https://pan.gbtgame.me">PanIndex</a></strong><br/>
+<sub>RESOURCE SYSTEM · 资源管理</sub><br/>
+网盘资源管理与发布平台，整合 Steam 信息、资源工作流和自动化发布。<br/>
+<a href="https://pan.gbtgame.me">访问平台 ↗</a>　·　<a href="https://github.com/nodesire7/panindex">项目源码 ↗</a>
+</p>
+<br clear="left"/>
+
+---
+
+<p>
+<a href="https://github.com/nodesire7/60s"><img align="left" src="./assets/project-60s.svg" width="180" alt="60s 项目插画" /></a>
+<strong><a href="https://github.com/nodesire7/60s">60s</a></strong><br/>
+<sub>DATA AUTOMATION · 数据自动化</sub><br/>
+自动化信息采集与内容发布，围绕定时更新、缓存策略和 Pages 构建持续迭代。<br/>
+<a href="https://github.com/nodesire7/60s">项目源码 ↗</a>
+</p>
+<br clear="left"/>
+
+---
+
+<p>
+<a href="https://github.com/nodesire7?tab=repositories"><img align="left" src="./assets/project-games.svg" width="180" alt="游戏工具项目插画" /></a>
+<strong>游戏工具与 Windows 实用程序</strong><br/>
+<sub>PC GAME UTILITIES · 游戏工具</sub><br/>
+面向 PC 游戏的工具、修改器与自动化项目，覆盖游戏体验优化和桌面效率工具。<br/>
+<a href="https://github.com/nodesire7/SlotboundF1">SlotboundF1</a>　·　<a href="https://github.com/nodesire7/DawnOfWar4Trainer">Dawn of War 4 Trainer</a>　·　<a href="https://github.com/nodesire7?tab=repositories">全部项目 ↗</a>
+</p>
+<br clear="left"/>
+
+## 技术栈　/　TOOLBOX
 
 | 方向 | 技术 |
 |:--|:--|
@@ -80,7 +80,7 @@
 | **Infrastructure** | Docker · Linux · Nginx |
 | **Workflow** | Git · GitHub Actions · CI/CD · API Integration |
 
-## GBTGAME 项目生态　/　ECOSYSTEM
+## GBTGAME　/　PROJECT ECOSYSTEM
 
 <div align="center">
 
@@ -88,16 +88,17 @@
 
 围绕游戏内容、社区交流、资源管理与媒体服务构建的项目生态。
 
-[官方网站](https://gbtgame.me)　·　[玩家社区](https://bbs.gbtgame.me)　·　[资源平台](https://pan.gbtgame.me)　·　[在线影院](https://tv.gbtgame.me)
+<a href="https://gbtgame.me">官方网站</a>　·　
+<a href="https://bbs.gbtgame.me">玩家社区</a>　·　
+<a href="https://pan.gbtgame.me">资源平台</a>　·　
+<a href="https://tv.gbtgame.me">在线影院</a>
 
 </div>
 
 ---
 
 <div align="center">
-
 <sub>BUILD · IMPROVE · REPEAT</sub>
-
 </div>
 
 <details>
@@ -107,7 +108,6 @@
 
 I build practical tools and services with a focus on usability, reliability, and long-term maintenance. My work spans automation, game utilities, web platforms, data workflows, and self-hosted infrastructure.
 
-**Featured work**
 - **GBT Online Cinema** — A self-hosted media platform for content discovery, playback, accounts, and danmaku.
 - **PanIndex** — Resource management and publishing workflows with Steam-related automation.
 - **60s** — Automated information collection and publishing with scheduled builds and caching.
